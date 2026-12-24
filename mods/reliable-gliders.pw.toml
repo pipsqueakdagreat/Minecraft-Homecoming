@@ -1,0 +1,13 @@
+name = "Reliable Gliders"
+filename = "reliable_gliders-2.1.1-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4e51be905a4235c7aadb402baada54d33c5aff7d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9784098
+project-id = 1528600

@@ -1,0 +1,13 @@
+name = "Immersive Panoramas"
+filename = "immersivepanoramas-neoforge-1.2-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "80515f0546d775ef39843d3e3a80e3e8cf7c35b3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10137165
+project-id = 1811308

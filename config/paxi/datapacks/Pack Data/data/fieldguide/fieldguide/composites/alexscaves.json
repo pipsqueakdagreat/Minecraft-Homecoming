@@ -1,0 +1,30 @@
+{
+  "values": [
+    {
+      "id": "alexscaves:pewen_sapling",
+      "structure_nbt": "alexscaves:pewen_tree",
+      "components": [
+        "alexscaves:pewen_log",
+		"alexscaves:pewen_wood",
+        "alexscaves:pewen_branch"
+      ]
+    },
+	{
+      "id": "alexscaves:ancient_sapling",
+      "structure_nbt": "alexscaves:ancient_tree",
+      "components": [
+        "minecraft:jungle_log",
+        "alexscaves:ancient_leaves",
+        "alexscaves:tree_star"
+      ]
+    },
+	{
+      "id": "alexscaves:thornwood_sapling",
+      "structure_nbt": "alexscaves:thornwood_tree",
+      "components": [
+        "alexscaves:thornwood_wood",
+        "alexscaves:thornwood_branch"
+      ]
+    }
+  ]
+}

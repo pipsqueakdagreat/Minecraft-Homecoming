@@ -1,0 +1,7 @@
+{
+  "id": "create:copper_ladders",
+  "type": "remi:group",
+  "contents": [
+    "create:copper_ladder"
+  ]
+}

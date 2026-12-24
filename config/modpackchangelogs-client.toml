@@ -1,0 +1,26 @@
+#The modpack this instance is. Empty values are read from Modpack Update Checker's and Better Compatibility Checker's configs.
+[Pack]
+	#Where the changelogs live: the raw URL of the pack's folder, holding meta.json and versions/<version>/changelog.txt.
+	#Example: https://raw.githubusercontent.com/LunaPixelStudios/Modpack-Update-Checker/new/bmc4forge/
+	Repository = "https://raw.githubusercontent.com/pipsqueakdagreat/family-modpack/main/"
+	#The name shown above the changelogs.
+	"Pack Name" = "Minecraft Homecoming"
+	#Shown as "By <author>" under the name.
+	"Pack Author" = ""
+	#The version of the pack this instance has, as it is named in meta.json (for example v63).
+	"Installed Version" = "v1.0.0"
+	#The pack's CurseForge page: a full URL or the project id. Empty: the project id from Better Compatibility Checker.
+	CurseForge = ""
+	#The pack's Modrinth page: a full URL or the project slug. Empty: no Modrinth button.
+	Modrinth = ""
+
+#What the mod shows on the title screen.
+[Display]
+	#A Changelog button next to Options on the title screen.
+	"Title Button" = true
+	#When a new pack version is out, show its changelog once on the title screen.
+	"Update Popup" = true
+	#After the popup was seen, remind of the update with a small notice in the corner at each start.
+	"Update Toast" = true
+	#Draw the changelog screens dark. The sun and moon button on the screen switches it too.
+	"Dark Mode" = true

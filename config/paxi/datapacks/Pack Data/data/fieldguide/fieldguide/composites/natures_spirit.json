@@ -1,0 +1,200 @@
+{
+  "values": [
+    {
+      "id": "natures_spirit:sugi_sapling",
+      "structure_nbt": "natures_spirit:sugi_tree",
+      "components": [
+        "natures_spirit:sugi_log",
+        "natures_spirit:sugi_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:fir_sapling",
+      "structure_nbt": "natures_spirit:fir_tree",
+      "components": [
+        "natures_spirit:fir_log",
+        "natures_spirit:fir_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:willow_sapling",
+      "structure_nbt": "natures_spirit:willow_tree",
+      "components": [
+        "natures_spirit:willow_log",
+        "natures_spirit:willow_leaves",
+        "natures_spirit:willow_vines",
+		"natures_spirit:willow_vines_plant"
+      ]
+    },
+	{
+      "id": "natures_spirit:aspen_sapling",
+      "structure_nbt": "natures_spirit:aspen_tree",
+      "components": [
+        "natures_spirit:aspen_log",
+        "natures_spirit:aspen_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:redwood_sapling",
+      "structure_nbt": "natures_spirit:redwood_tree",
+      "components": [
+        "natures_spirit:redwood_log",
+        "natures_spirit:redwood_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:white_wisteria_sapling",
+      "structure_nbt": "natures_spirit:white_wisteria_tree",
+      "components": [
+        "natures_spirit:wisteria_log",
+        "natures_spirit:wisteria_leaves",
+		"natures_spirit:part_white_wisteria_leaves",
+		"natures_spirit:white_wisteria_leaves",
+        "natures_spirit:white_wisteria_vines",
+		"natures_spirit:white_wisteria_vines_plant"
+      ]
+    },
+	{
+      "id": "natures_spirit:blue_wisteria_sapling",
+      "structure_nbt": "natures_spirit:blue_wisteria_tree",
+      "components": [
+        "natures_spirit:wisteria_log",
+        "natures_spirit:wisteria_leaves",
+		"natures_spirit:part_blue_wisteria_leaves",
+		"natures_spirit:blue_wisteria_leaves",
+        "natures_spirit:blue_wisteria_vines",
+		"natures_spirit:blue_wisteria_vines_plant"
+      ]
+    },
+	{
+      "id": "natures_spirit:pink_wisteria_sapling",
+      "structure_nbt": "natures_spirit:pink_wisteria_tree",
+      "components": [
+        "natures_spirit:wisteria_log",
+        "natures_spirit:wisteria_leaves",
+		"natures_spirit:part_pink_wisteria_leaves",
+		"natures_spirit:pink_wisteria_leaves",
+        "natures_spirit:pink_wisteria_vines",
+		"natures_spirit:pink_wisteria_vines_plant"
+      ]
+    },
+	{
+      "id": "natures_spirit:purple_wisteria_sapling",
+      "structure_nbt": "natures_spirit:purple_wisteria_tree",
+      "components": [
+        "natures_spirit:wisteria_log",
+        "natures_spirit:wisteria_leaves",
+		"natures_spirit:part_purple_wisteria_leaves",
+		"natures_spirit:purple_wisteria_leaves",
+        "natures_spirit:purple_wisteria_vines",
+		"natures_spirit:purple_wisteria_vines_plant"
+      ]
+    },
+	{
+      "id": "natures_spirit:red_maple_sapling",
+      "structure_nbt": "natures_spirit:red_maple_tree",
+      "components": [
+        "natures_spirit:maple_log",
+        "natures_spirit:red_maple_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:orange_maple_sapling",
+      "structure_nbt": "natures_spirit:orange_maple_tree",
+      "components": [
+        "natures_spirit:maple_log",
+        "natures_spirit:orange_maple_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:yellow_maple_sapling",
+      "structure_nbt": "natures_spirit:yellow_maple_tree",
+      "components": [
+        "natures_spirit:maple_log",
+        "natures_spirit:yellow_maple_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:cypress_sapling",
+      "structure_nbt": "natures_spirit:cypress_tree",
+      "components": [
+        "natures_spirit:cypress_log",
+        "natures_spirit:cypress_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:olive_sapling",
+      "structure_nbt": "natures_spirit:olive_tree",
+      "components": [
+        "natures_spirit:olive_log",
+        "natures_spirit:olive_leaves",
+        "natures_spirit:olive_branch"
+      ]
+    },
+	{
+      "id": "natures_spirit:joshua_sapling",
+      "structure_nbt": "natures_spirit:joshua_tree",
+      "components": [
+        "natures_spirit:joshua_log",
+        "natures_spirit:joshua_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:ghaf_sapling",
+      "structure_nbt": "natures_spirit:ghaf_tree",
+      "components": [
+        "natures_spirit:ghaf_log",
+        "natures_spirit:ghaf_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:palo_verde_sapling",
+      "structure_nbt": "natures_spirit:palo_verde_tree",
+      "components": [
+        "natures_spirit:palo_verde_log",
+        "natures_spirit:palo_verde_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:cedar_sapling",
+      "structure_nbt": "natures_spirit:cedar_tree",
+      "components": [
+        "natures_spirit:cedar_log",
+        "natures_spirit:cedar_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:larch_sapling",
+      "structure_nbt": "natures_spirit:larch_tree",
+      "components": [
+        "natures_spirit:larch_log",
+        "natures_spirit:larch_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:mahogany_sapling",
+      "structure_nbt": "natures_spirit:mahogany_tree",
+      "components": [
+        "natures_spirit:mahogany_log",
+        "natures_spirit:mahogany_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:saxaul_sapling",
+      "structure_nbt": "natures_spirit:saxaul_tree",
+      "components": [
+        "natures_spirit:saxaul_log",
+        "natures_spirit:saxaul_leaves"
+      ]
+    },
+	{
+      "id": "natures_spirit:coconut_sprout",
+      "structure_nbt": "natures_spirit:coconut_tree",
+      "components": [
+        "natures_spirit:coconut_log",
+        "natures_spirit:coconut_leaves",
+		"natures_spirit:coconut"
+      ]
+    }
+  ]
+}

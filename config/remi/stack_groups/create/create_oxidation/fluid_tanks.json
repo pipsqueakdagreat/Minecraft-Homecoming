@@ -1,0 +1,7 @@
+{
+  "id": "create:fluid_tanks",
+  "type": "remi:group",
+  "contents": [
+    "create:fluid_tank"
+  ]
+}

@@ -1,0 +1,9 @@
+#Render clouds with the 1.21.6+ cloud renderer. When disabled, vanilla 1.21.1 clouds are used.
+enabled = true
+#Cloud render distance in chunks (the Cloud Distance option of 1.21.5+). Also used as the cloud fog end.
+# Default: 64
+# Range: 4 ~ 128
+cloudDistanceChunks = 64
+#Use the post/transparency.fsh shader of a 1.21-style resource pack for the Fabulous transparency composite.
+#Only has an effect when a resource pack actually provides that file and Fabulous graphics are on.
+usePackTransparencyShader = true

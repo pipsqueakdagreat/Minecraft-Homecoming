@@ -1,0 +1,21 @@
+{
+  "id": "minecraft:flowers",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:flowers",
+	"spawn:zombified_flower"
+  ],
+  "exclusions": [
+    "minecraft:mangrove_propagule",
+	"minecraft:flowering_azalea",
+	"minecraft:flowering_azalea_leaves",
+	"minecraft:cherry_leaves",
+	"subterrous:yellow_azalea",
+	"subterrous:yellow_azalea_leaves",
+	"subterrous:white_azalea",
+	"subterrous:white_azalea_leaves",
+	"biomesoplenty:flowering_oak_leaves",
+	"biomesoplenty:snowblossom_leaves",
+	"biomesoplenty:jacaranda_leaves"
+  ]
+}

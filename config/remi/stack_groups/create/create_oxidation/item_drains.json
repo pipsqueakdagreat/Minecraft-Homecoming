@@ -1,0 +1,7 @@
+{
+  "id": "create:item_drains",
+  "type": "remi:group",
+  "contents": [
+    "create:item_drain"
+  ]
+}

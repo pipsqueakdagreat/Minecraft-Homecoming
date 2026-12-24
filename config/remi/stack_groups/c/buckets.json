@@ -1,0 +1,19 @@
+{
+  "id": "c:buckets",
+  "type": "remi:group",
+  "contents": [
+    "#c:buckets"
+  ],
+  "exclusions": [
+    "windswept:wooden_bucket",
+	"windswept:wooden_water_bucket",
+	"windswept:wooden_powder_snow_bucket",
+	"windswept:wooden_milk_bucket",
+	"windswept:wooden_honey_bucket",
+	"windswept:wooden_chocolate_bucket",
+	"minersdelight:copper_cup",
+	"minersdelight:water_cup",
+	"minersdelight:milk_cup",
+	"minersdelight:powder_snow_cup"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "oreganized:crystal_glass_panes",
+  "tag": "oreganized:crystal_glass_panes",
+  "registry": "minecraft:item",
+  "enabled": true
+}

@@ -1,0 +1,13 @@
+name = "CraftedCore"
+filename = "craftedcore-5.8.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8cd3ef73cb6deb6f80de436c59d15a640befcba8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9372835
+project-id = 923377

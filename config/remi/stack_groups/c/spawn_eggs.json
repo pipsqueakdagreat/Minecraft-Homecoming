@@ -1,0 +1,5 @@
+{
+  "id": "c:spawn_eggs",
+  "type": "remi:regex",
+  "regex": ".*spawn_egg.*"
+}

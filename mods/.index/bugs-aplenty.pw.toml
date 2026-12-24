@@ -1,0 +1,13 @@
+filename = 'BugsAplenty(NEOFORGE)V3.jar'
+name = 'Bugs Aplenty'
+side = 'both'
+
+[download]
+hash = '87c2249154a052eca98b06970004b21e688d9ad7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5831486
+project-id = 843202

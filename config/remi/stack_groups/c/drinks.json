@@ -1,0 +1,13 @@
+{
+  "id": "c:drinks",
+  "type": "remi:group",
+  "contents": [
+    "#c:drinks"
+  ],
+  "exclusions": [
+    "minecraft:milk_bucket",
+	"minecraft:potion",
+	"minecraft:ominous_bottle",
+	"minersdelight:milk_cup"
+  ]
+}

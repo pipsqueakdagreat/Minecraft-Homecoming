@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "another_furniture:stools",
+  "tag": "another_furniture:stools",
+  "registry": "minecraft:item",
+  "enabled": true
+}

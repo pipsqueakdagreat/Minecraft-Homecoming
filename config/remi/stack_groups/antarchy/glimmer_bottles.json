@@ -1,0 +1,7 @@
+{
+  "id": "antarchy:glimmer_bottles",
+  "type": "remi:group",
+  "contents": [
+    "antarchy:glimmer_bottle"
+  ]
+}

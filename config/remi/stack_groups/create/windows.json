@@ -1,0 +1,5 @@
+{
+  "id": "create:windows",
+  "type": "remi:regex",
+  "regex": ".*window"
+}

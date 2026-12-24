@@ -1,0 +1,5 @@
+{
+  "id": "antarchy:fossils",
+  "type": "remi:regex",
+  "regex": "antarchy:.*fossil"
+}

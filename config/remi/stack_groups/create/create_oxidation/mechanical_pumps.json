@@ -1,0 +1,7 @@
+{
+  "id": "create:mechanical_pumps",
+  "type": "remi:group",
+  "contents": [
+    "create:mechanical_pump"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "create:spouts",
+  "type": "remi:group",
+  "contents": [
+    "create:spout"
+  ]
+}

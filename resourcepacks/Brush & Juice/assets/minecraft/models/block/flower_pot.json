@@ -1,0 +1,64 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made by CerealConJugo",
+	"ambientocclusion": false,
+	"textures": {
+		"body": "minecraft:block/flower_pot",
+		"particle": "#body",
+		"dirt": "minecraft:block/farmland_moist_side"
+	},
+	"elements": [
+		{
+			"from": [5, 0, 5],
+			"to": [6, 6, 11],
+			"faces": {
+				"north": {"uv": [10, 10, 11, 16], "texture": "#body"},
+				"east": {"uv": [5, 10, 11, 16], "texture": "#body"},
+				"south": {"uv": [5, 10, 6, 16], "texture": "#body"},
+				"west": {"uv": [5, 10, 11, 16], "texture": "#body"},
+				"up": {"uv": [5, 5, 6, 11], "texture": "#body"},
+				"down": {"uv": [5, 5, 6, 11], "texture": "#body", "cullface": "down"}
+			}
+		},
+		{
+			"from": [10, 0, 5],
+			"to": [11, 6, 11],
+			"faces": {
+				"north": {"uv": [5, 10, 6, 16], "texture": "#body"},
+				"east": {"uv": [5, 10, 11, 16], "texture": "#body"},
+				"south": {"uv": [10, 10, 11, 16], "texture": "#body"},
+				"west": {"uv": [5, 10, 11, 16], "texture": "#body"},
+				"up": {"uv": [10, 5, 11, 11], "texture": "#body"},
+				"down": {"uv": [10, 5, 11, 11], "texture": "#body", "cullface": "down"}
+			}
+		},
+		{
+			"from": [6, 0, 5],
+			"to": [10, 6, 6],
+			"faces": {
+				"north": {"uv": [6, 10, 10, 16], "texture": "#body"},
+				"south": {"uv": [6, 10, 10, 16], "texture": "#body"},
+				"up": {"uv": [6, 5, 10, 6], "texture": "#body"},
+				"down": {"uv": [6, 10, 10, 11], "texture": "#body", "cullface": "down"}
+			}
+		},
+		{
+			"from": [6, 0, 10],
+			"to": [10, 6, 11],
+			"faces": {
+				"north": {"uv": [6, 10, 10, 16], "texture": "#body"},
+				"south": {"uv": [6, 10, 10, 16], "texture": "#body"},
+				"up": {"uv": [6, 10, 10, 11], "texture": "#body"},
+				"down": {"uv": [6, 5, 10, 6], "texture": "#body", "cullface": "down"}
+			}
+		},
+		{
+			"from": [6, 0, 6],
+			"to": [10, 4, 10],
+			"faces": {
+				"up": {"uv": [2, 1, 6, 5], "texture": "#dirt"},
+				"down": {"uv": [8, 15, 9, 16], "texture": "#body", "cullface": "down"}
+			}
+		}
+	]
+}

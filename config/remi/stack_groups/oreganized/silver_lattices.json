@@ -1,0 +1,9 @@
+{
+  "id": "oreganized:silver_lattices",
+  "type": "remi:group",
+  "contents": [
+    "oreganized:silver_lattice",
+	"oreganized:blemished_silver_lattice",
+	"oreganized:tarnished_silver_lattice"
+  ]
+}

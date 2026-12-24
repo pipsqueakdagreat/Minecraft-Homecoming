@@ -1,0 +1,16 @@
+{
+  "item.biomesoplenty.blood_bucket": "Agar Bucket",
+  
+  "block.biomesoplenty.blood": "Agar",
+  "block.biomesoplenty.eyebulb": "Slimebud",
+  "block.biomesoplenty.flesh": "Mold",
+  "block.biomesoplenty.flesh_tendons": "Sporangia",
+  "block.biomesoplenty.flesh_tendons_strand": "Sporangia Strand",
+  "block.biomesoplenty.hair": "Amoeba",
+  "block.biomesoplenty.porous_flesh": "Bubbly Mold",
+  "block.biomesoplenty.pus_bubble": "Protoplasm",
+  
+  "subtitles.block.biomesoplenty.blood.ambient": "Agar gurgles",
+  "subtitles.block.biomesoplenty.flesh_tendon.drip": "Spores drip",
+  "subtitles.block.biomesoplenty.pus_bubble.pop": "Protoplasm pops"
+}

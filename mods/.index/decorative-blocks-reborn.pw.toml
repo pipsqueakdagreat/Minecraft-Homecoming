@@ -1,0 +1,13 @@
+filename = 'DecorativeBlocks-Reborn-neoforge-1.21.1-6.0.3.jar'
+name = 'Decorative Blocks Reborn'
+side = 'both'
+
+[download]
+hash = '6e4090288a75d2a8ca695007beb6febe6876db93'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10347075
+project-id = 1327768

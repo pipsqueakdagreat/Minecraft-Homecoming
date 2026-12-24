@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "another_furniture:minecraft_block_benches",
+  "tag": "another_furniture:benches",
+  "registry": "minecraft:block",
+  "enabled": true
+}

@@ -1,0 +1,18 @@
+{
+  "values": [
+	"spawn:angler_fish_bucket",
+	"spawn:bluefish_bucket",
+	"spawn:herring_bucket",
+	"spawn:blenny_bucket",
+	"spawn:pilot_fish_bucket",
+	"spawn:baby_sunfish_bucket",
+	"spawn:tuna_egg_bucket",
+	"spawn:seahorse_bucket",
+	"spawn:coastal_crab_bucket",
+	"spawn:baby_sea_cow_bucket",
+	"spawn:baby_flukeshroom_bucket",
+	"spawn:baby_seal_bucket",
+	"species:deepfish_bucket",
+	"peaceless:mimic_bucket"
+  ]
+}

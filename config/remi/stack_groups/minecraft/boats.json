@@ -1,0 +1,13 @@
+{
+  "id": "minecraft:boats",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:boats"
+  ],
+  "exclusions": [
+    "#minecraft:chest_boats",
+	"#supplementaries:cannon_boats",
+	"#fish_n_ships:sailboats",
+	"#fish_n_ships:canoes"
+  ]
+}

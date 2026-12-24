@@ -1,0 +1,39 @@
+{
+	"variants": {
+		"age=0": {
+			"model": "minecraft:block/crops/wheat_stage0"
+		},
+		"age=1": {
+			"model": "minecraft:block/crops/wheat_stage1"
+		},
+		"age=2": {
+			"model": "minecraft:block/crops/wheat_stage2"
+		},
+		"age=3": {
+			"model": "minecraft:block/crops/wheat_stage3"
+		},
+		"age=4": {
+			"model": "minecraft:block/crops/wheat_stage4"
+		},
+		"age=5": {
+			"model": "minecraft:block/crops/wheat_stage5"
+		},
+		"age=6": {
+			"model": "minecraft:block/crops/wheat_stage6"
+		},
+		"age=7": [
+			{
+				"model": "minecraft:block/crops/wheat_stage7",
+				"weight": 4
+			},
+			{
+				"model": "minecraft:block/crops/wheat_stage7_a0",
+				"weight": 3
+			},
+			{
+				"model": "minecraft:block/crops/wheat_stage7_a1",
+				"weight": 3
+			}
+		]
+	}
+}

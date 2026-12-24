@@ -1,0 +1,13 @@
+name = "Modpack Changelogs"
+filename = "modpackchangelogs-1.0.5-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e3f9fce92f9bf95b80ebcf67e631c8a9eea33ea7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10497320
+project-id = 1868370

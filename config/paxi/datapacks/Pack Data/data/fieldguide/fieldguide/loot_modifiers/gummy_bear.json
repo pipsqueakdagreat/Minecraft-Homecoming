@@ -1,0 +1,38 @@
+{
+  "additions": [
+    {
+      "entry": "alexscaves:gummy_bear#GREEN",
+      "value": [ "alexscaves:gelatin_green", "alexscaves:sweetish_fish_green" ]
+    },
+	{
+      "entry": "alexscaves:gummy_bear#YELLOW",
+      "value": [ "alexscaves:gelatin_yellow", "alexscaves:sweetish_fish_yellow" ]
+    },
+	{
+      "entry": "alexscaves:gummy_bear#BLUE",
+      "value": [ "alexscaves:gelatin_blue", "alexscaves:sweetish_fish_blue" ]
+    },
+	{
+      "entry": "alexscaves:gummy_bear#PINK",
+      "value": [ "alexscaves:gelatin_pink", "alexscaves:sweetish_fish_pink" ]
+    }
+  ],
+  "removals": [
+    {
+      "entry": "alexscaves:gummy_bear#GREEN",
+      "value": [ "alexscaves:gelatin_red", "alexscaves:sweetish_fish_red" ]
+    },
+	{
+      "entry": "alexscaves:gummy_bear#YELLOW",
+      "value": [ "alexscaves:gelatin_red", "alexscaves:sweetish_fish_red" ]
+    },
+	{
+      "entry": "alexscaves:gummy_bear#BLUE",
+      "value": [ "alexscaves:gelatin_red", "alexscaves:sweetish_fish_red" ]
+    },
+	{
+      "entry": "alexscaves:gummy_bear#PINK",
+      "value": [ "alexscaves:gelatin_red", "alexscaves:sweetish_fish_red" ]
+    }
+  ]
+}

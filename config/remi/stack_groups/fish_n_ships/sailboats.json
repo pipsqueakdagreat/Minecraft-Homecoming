@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "fish_n_ships:sailboats",
+  "tag": "fish_n_ships:sailboats",
+  "registry": "minecraft:item",
+  "enabled": true
+}

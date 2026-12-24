@@ -1,0 +1,13 @@
+name = "Peaceless"
+filename = "peaceless-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "76932927fd1a974fb4500641436494e4698b9686"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8496269
+project-id = 1622671

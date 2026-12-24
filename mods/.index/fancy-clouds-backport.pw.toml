@@ -1,0 +1,13 @@
+filename = 'fancycloudsbackport-1.0.0.jar'
+name = 'Fancy Clouds Backport'
+side = 'both'
+
+[download]
+hash = '103a330980187322634f7a37ab3da7c4938283e8'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9029331
+project-id = 1720952

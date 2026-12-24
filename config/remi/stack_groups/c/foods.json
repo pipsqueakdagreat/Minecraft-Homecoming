@@ -1,0 +1,13 @@
+{
+  "id": "c:foods",
+  "type": "remi:group",
+  "contents": [
+    "#c:foods"
+  ],
+  "exclusions": [
+    "#c:drinks",
+    "minecraft:ominous_bottle",
+	"minecraft:suspicious_stew",
+	"farmersdelight:dog_food"
+  ]
+}

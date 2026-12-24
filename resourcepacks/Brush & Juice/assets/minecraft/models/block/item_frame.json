@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/templates/template_item_frame",
+	"textures": {
+		"body": "minecraft:block/item_frame"
+	}
+}

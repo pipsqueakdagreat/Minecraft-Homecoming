@@ -1,0 +1,9 @@
+{
+  "id": "c:seeds",
+  "type": "remi:group",
+  "contents": [
+    "#c:seeds",
+	"minecraft:cocoa_beans",
+	"minecraft:pitcher_pod"
+  ]
+}

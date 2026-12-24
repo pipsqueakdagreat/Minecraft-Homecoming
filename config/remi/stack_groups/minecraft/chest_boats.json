@@ -1,0 +1,12 @@
+{
+  "id": "minecraft:chest_boats",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:chest_boats"
+  ],
+  "exclusions": [
+    "#fish_n_ships:chest_canoes",
+	"#fish_n_ships:double_chest_canoes",
+	"#fish_n_ships:chest_sailboats"
+  ]
+}

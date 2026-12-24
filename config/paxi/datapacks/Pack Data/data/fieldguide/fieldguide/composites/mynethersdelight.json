@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "mynethersdelight:powdery_cane",
+	  "render": [
+		"mynethersdelight:powdery_cannon",
+        "mynethersdelight:powdery_cannon|leaves=small,lit=true",
+		"mynethersdelight:bullet_pepper"
+      ],
+	  "components": [
+        "mynethersdelight:powdery_cannon",
+        "mynethersdelight:bullet_pepper"
+      ]
+    }
+  ]
+}

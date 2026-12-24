@@ -1,0 +1,10 @@
+{
+  "id": "bugs_aplenty:bug_bottles",
+  "type": "remi:group",
+  "contents": [
+    "bugs_aplenty:silverfish_bottle",
+	"bugs_aplenty:endermite_bottle",
+	"bugs_aplenty:bee_bottle",
+	"bugs_aplenty:termite_bottle"
+  ]
+}

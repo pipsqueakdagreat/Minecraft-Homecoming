@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "alexscaves:rock_candies",
+  "tag": "alexscaves:rock_candies",
+  "registry": "minecraft:item",
+  "enabled": true
+}

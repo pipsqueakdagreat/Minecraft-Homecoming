@@ -1,0 +1,7 @@
+{
+  "id": "alexscaves:jelly_beans",
+  "type": "remi:group",
+  "contents": [
+    "alexscaves:jelly_bean"
+  ]
+}

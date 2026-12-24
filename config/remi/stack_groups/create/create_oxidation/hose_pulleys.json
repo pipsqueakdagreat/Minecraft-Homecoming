@@ -1,0 +1,7 @@
+{
+  "id": "create:hose_pulleys",
+  "type": "remi:group",
+  "contents": [
+    "create:hose_pulley"
+  ]
+}

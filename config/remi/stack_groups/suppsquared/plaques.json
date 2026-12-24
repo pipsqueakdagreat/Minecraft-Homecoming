@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "suppsquared:minecraft_block_plaques",
+  "tag": "suppsquared:plaques",
+  "registry": "minecraft:block",
+  "enabled": true
+}

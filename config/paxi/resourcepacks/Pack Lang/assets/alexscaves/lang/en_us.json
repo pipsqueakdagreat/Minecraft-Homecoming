@@ -1,0 +1,47 @@
+{
+  "block.alexscaves.sulfur": "Toxic Sulfur",
+  "block.alexscaves.sulfur_cluster": "Toxic Sulfur Cluster",
+  "block.alexscaves.sulfur_bud_small": "Small Toxic Sulfur Bud",
+  "block.alexscaves.sulfur_bud_medium": "Medium Toxic Sulfur Bud",
+  "block.alexscaves.sulfur_bud_large": "Large Toxic Sulfur Bud",
+  "item.alexscaves.sulfur_dust": "Toxic Sulfur Dust",
+  "advancements.alexscaves.sulfur_dust.desc": "Obtain Toxic Sulfur Dust from Toxic Sulfur Clusters",
+  
+  "block.alexscaves.block_of_uranium": "Block of Toxic Uranium",
+  "item.alexscaves.uranium": "Toxic Uranium",
+  "item.alexscaves.uranium_shard": "Toxic Uranium Shard",
+
+  "item.alexscaves.sack_of_sating": "Bundle of Sating",
+  "advancements.alexscaves.sack_of_sating.desc": "Craft a Bundle of Sating to keep you continuously well-fed",
+
+  "item.alexscaves.limestone_spear": "Limestone Javelin",
+  "item.alexscaves.limestone_spear_inventory": "Limestone Javelin",
+
+  "item.alexscaves.extinction_spear": "Extinction Javelin",
+  "item.alexscaves.extinction_spear_inventory": "Extinction Javelin",
+
+  "item.alexscaves.frostmint_spear": "Frostmint Javelin",
+  "item.alexscaves.frostmint_spear_inventory": "Frostmint Javelin",
+
+  "entity.alexscaves.limestone_spear": "Limestone Javelin",
+  "entity.alexscaves.extinction_spear": "Extinction Javelin",
+
+  "entity.alexscaves.frostmint_spear": "Frostmint Javelin",
+
+  "advancements.alexscaves.extinction_spear.desc": "Craft an Extinction Javelin from the remains of the Luxtructosaurus",
+  "advancements.alexscaves.frostmint_spear.desc": "Craft a javelin from Frostmint and Candy Canes that can chill multiple foes on impact",
+
+  "alexscaves.sound.subtitle.limestone_spear_throw": "Limestone Javelin chucked",
+  "alexscaves.sound.subtitle.limestone_spear_hit": "Limestone Javelin stabs",
+  "alexscaves.sound.subtitle.extinction_spear_throw": "Extinction Javelin chucked",
+  "alexscaves.sound.subtitle.extinction_spear_hit": "Extinction Javelin stabs",
+  "alexscaves.sound.subtitle.extinction_spear_summon": "Extinction Javelin summons",
+  "alexscaves.sound.subtitle.frostmint_spear_throw": "Frostmint Javelin chucked",
+  "alexscaves.sound.subtitle.frostmint_spear_hit": "Frostmint Javelin stabs",
+
+  "enchantment.alexscaves.plummeting_flight.desc": "Extinction Javelin Subterranodon attack carries foes higher and for longer",
+  "enchantment.alexscaves.herd_phalanx.desc": "Extinction Javelin Grottoceratops defense summons more armored heads",
+  "enchantment.alexscaves.chomping_spirit.desc": "Extinction Javelin Tremorsaurus attack deals increased damage"
+
+}
+

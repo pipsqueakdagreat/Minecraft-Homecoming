@@ -1,0 +1,22 @@
+{
+  "additions": [
+    {
+      "entry": "alexsmobs:guster#red",
+      "value": [ "minecraft:red_sand" ]
+    },
+	{
+      "entry": "alexsmobs:guster#soul",
+      "value": [ "minecraft:soul_sand" ]
+    }
+  ],
+  "removals": [
+    {
+      "entry": "alexsmobs:guster#red",
+      "value": [ "minecraft:sand" ]
+    },
+	{
+      "entry": "alexsmobs:guster#soul",
+      "value": [ "minecraft:sand" ]
+    }
+  ]
+}

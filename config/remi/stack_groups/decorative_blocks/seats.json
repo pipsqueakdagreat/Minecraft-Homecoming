@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "decorative_blocks:seats",
+  "tag": "decorative_blocks:seats",
+  "registry": "minecraft:item",
+  "enabled": true
+}

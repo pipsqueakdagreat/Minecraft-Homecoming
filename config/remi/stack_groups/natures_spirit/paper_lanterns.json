@@ -1,0 +1,5 @@
+{
+  "id": "natures_spirit:paper_lanterns",
+  "type": "remi:regex",
+  "regex": "natures_spirit:.*paper_lantern"
+}

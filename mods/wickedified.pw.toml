@@ -1,0 +1,13 @@
+name = "Species - Wickedified!"
+filename = "wickedified-1.21-3.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ed8e8f9a1e68c9fc207eb43454db46492754e5f9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9916713
+project-id = 1819723

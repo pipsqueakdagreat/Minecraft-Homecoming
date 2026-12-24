@@ -1,0 +1,10 @@
+{
+  "id": "minecraft:saplings",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:saplings",
+	"natures_spirit:coconut_sprout",
+	"subterrous:yellow_azalea",
+	"subterrous:white_azalea"
+  ]
+}

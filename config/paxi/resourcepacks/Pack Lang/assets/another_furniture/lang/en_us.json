@@ -1,0 +1,15 @@
+{
+    "block.another_furniture.oak_shelf": "Oak Support",
+    "block.another_furniture.spruce_shelf": "Spruce Support",
+    "block.another_furniture.birch_shelf": "Birch Support",
+    "block.another_furniture.jungle_shelf": "Jungle Support",
+    "block.another_furniture.acacia_shelf": "Acacia Support",
+    "block.another_furniture.dark_oak_shelf": "Dark Oak Support",
+    "block.another_furniture.mangrove_shelf": "Mangrove Support",
+    "block.another_furniture.crimson_shelf": "Crimson Support",
+    "block.another_furniture.warped_shelf": "Warped Support",
+	"block.another_furniture.bamboo_shelf": "Bamboo Support",
+    "block.another_furniture.cherry_shelf": "Cherry Support",
+	
+	"item.another_furniture.furniture_hammer": "Furniture Hammer"
+}

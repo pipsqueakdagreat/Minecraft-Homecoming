@@ -1,0 +1,13 @@
+name = "MVSI - Moog's Voyager Structures Integrated"
+filename = "MoogsVoyagerStructuresIntegrated-neoforge-1.21.1-2.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8e53e59825263a1d51e976e4c6c63423e7615c2c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8661797
+project-id = 1542803

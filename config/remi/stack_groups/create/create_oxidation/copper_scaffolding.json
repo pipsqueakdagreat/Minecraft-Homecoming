@@ -1,0 +1,7 @@
+{
+  "id": "create:copper_scaffolding",
+  "type": "remi:group",
+  "contents": [
+    "create:copper_scaffolding"
+  ]
+}

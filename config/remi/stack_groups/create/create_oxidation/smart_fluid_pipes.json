@@ -1,0 +1,7 @@
+{
+  "id": "create:smart_fluid_pipes",
+  "type": "remi:group",
+  "contents": [
+    "create:smart_fluid_pipe"
+  ]
+}

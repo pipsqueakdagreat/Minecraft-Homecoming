@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "netherexp:shotgun_shells",
+  "tag": "netherexp:shotgun_shells",
+  "registry": "minecraft:item",
+  "enabled": true
+}

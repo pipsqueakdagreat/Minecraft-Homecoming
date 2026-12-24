@@ -1,0 +1,13 @@
+name = "VeinMiner Mod"
+filename = "veinminer-neoforge-2.14.1-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1d61424b673a49ab178b63309fc563b1ba100f9e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9947801
+project-id = 1556559

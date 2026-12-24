@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "spawn:minecraft_block_clam_cases",
+  "tag": "spawn:clam_cases",
+  "registry": "minecraft:block",
+  "enabled": true
+}

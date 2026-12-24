@@ -1,0 +1,13 @@
+filename = 'slime_time-1.2.3+1.21.1-neoforge.jar'
+name = 'Slime Time'
+side = 'both'
+
+[download]
+hash = 'ef17250000949e74e03f9e71376e5a80ba30bd2803a8aceb8c27f6aab8b65d591ca00af583777c21a0196ec84c2569834164ef0bb42060ed2c0c08136de4188a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/RRsJmoGM/versions/vFVfORtj/slime_time-1.2.3%2B1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'RRsJmoGM'
+version = 'vFVfORtj'

@@ -1,0 +1,13 @@
+{
+  "values": [
+    {
+      "id": "subterrous:rootwood_rootlet",
+      "structure_nbt": "subterrous:rootwood_tree",
+      "components": [
+        "subterrous:rootwood_log",
+		"subterrous:root_fruit",
+        "minecraft:hanging_roots"
+      ]
+    }
+  ]
+}

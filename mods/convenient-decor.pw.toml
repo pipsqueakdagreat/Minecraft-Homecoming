@@ -1,0 +1,13 @@
+name = "Convenient Decor"
+filename = "convenientdecor-0.4.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4343d688dda77a3082d1bdd43ecf0df9ce71908c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7665795
+project-id = 794452

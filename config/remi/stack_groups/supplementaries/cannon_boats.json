@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "supplementaries:cannon_boats",
+  "tag": "supplementaries:cannon_boats",
+  "registry": "minecraft:item",
+  "enabled": true
+}

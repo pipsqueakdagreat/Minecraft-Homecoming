@@ -1,0 +1,5 @@
+{
+  "id": "antarchy:glimmer_sigils",
+  "type": "remi:regex",
+  "regex": ".*glimmer_sigil"
+}

@@ -1,0 +1,13 @@
+name = "Species"
+filename = "species-4.1_1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "237ff39753371979e0073db29240b69e4045ce2b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9794493
+project-id = 857737

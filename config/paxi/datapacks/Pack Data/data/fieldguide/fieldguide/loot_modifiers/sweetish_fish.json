@@ -1,0 +1,38 @@
+{
+  "additions": [
+    {
+      "entry": "alexscaves:sweetish_fish#GREEN",
+      "value": "alexscaves:sweetish_fish_green"
+    },
+	{
+      "entry": "alexscaves:sweetish_fish#YELLOW",
+      "value": "alexscaves:sweetish_fish_yellow"
+    },
+	{
+      "entry": "alexscaves:sweetish_fish#BLUE",
+      "value": "alexscaves:sweetish_fish_blue"
+    },
+	{
+      "entry": "alexscaves:sweetish_fish#PINK",
+      "value": "alexscaves:sweetish_fish_pink"
+    }
+  ],
+  "removals": [
+    {
+      "entry": "alexscaves:sweetish_fish#GREEN",
+      "value": "alexscaves:sweetish_fish_red"
+    },
+	{
+      "entry": "alexscaves:sweetish_fish#YELLOW",
+      "value": "alexscaves:sweetish_fish_red"
+    },
+	{
+      "entry": "alexscaves:sweetish_fish#BLUE",
+      "value": "alexscaves:sweetish_fish_red"
+    },
+	{
+      "entry": "alexscaves:sweetish_fish#PINK",
+      "value": "alexscaves:sweetish_fish_red"
+    }
+  ]
+}

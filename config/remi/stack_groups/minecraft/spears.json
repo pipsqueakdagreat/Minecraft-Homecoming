@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "minecraft:spears",
+  "tag": "minecraft:spears",
+  "registry": "minecraft:item",
+  "enabled": true
+}

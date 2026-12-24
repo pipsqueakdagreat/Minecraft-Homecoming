@@ -1,0 +1,13 @@
+name = "Reliable Backpacks"
+filename = "reliable_backpacks-neoforge-1.21.1-1.10.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1f3b8ecece008c61f11541b7e9eaba7c71a1ed67"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9712590
+project-id = 1484454

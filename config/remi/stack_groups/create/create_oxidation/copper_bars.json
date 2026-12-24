@@ -1,0 +1,7 @@
+{
+  "id": "create:copper_bars",
+  "type": "remi:group",
+  "contents": [
+    "create:copper_bars"
+  ]
+}

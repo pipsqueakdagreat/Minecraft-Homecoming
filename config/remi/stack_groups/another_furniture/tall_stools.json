@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "another_furniture:tall_stools",
+  "tag": "another_furniture:tall_stools",
+  "registry": "minecraft:item",
+  "enabled": true
+}

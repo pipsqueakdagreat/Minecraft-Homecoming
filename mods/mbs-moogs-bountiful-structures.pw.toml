@@ -1,0 +1,13 @@
+name = "MBS - Moog's Bountiful Structures"
+filename = "MoogsBountifulStructures-universal-1.21-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7c79c63bf87d247303754e97b55c82a065b428b7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10063413
+project-id = 1499680

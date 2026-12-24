@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "alexscaves:minecraft_block_cave_paintings",
+  "tag": "alexscaves:cave_paintings",
+  "registry": "minecraft:block",
+  "enabled": true
+}

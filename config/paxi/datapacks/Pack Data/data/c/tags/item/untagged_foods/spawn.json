@@ -1,0 +1,31 @@
+{
+  "values": [
+	"spawn:roasted_sunflower_seeds",
+	"spawn:dates",
+	"spawn:dodo",
+	"spawn:cooked_dodo",
+	"spawn:bluefish",
+	"spawn:cooked_bluefish",
+	"spawn:herring",
+	"spawn:cooked_herring",
+	"spawn:tuna_chunk",
+	"spawn:cooked_tuna_chunk",
+	"spawn:angler_fish",
+	"spawn:escargot",
+	"spawn:cooked_clam",
+	"spawn:tuna_sandwich",
+	"spawn:date_cookie",
+	"spawn:tuna_slice",
+	"spawn:cooked_tuna_slice",
+	"spawn:tuna_roll",
+	"spawn:steamed_clams",
+	"spawn:herring_slice",
+	"spawn:cooked_herring_slice",
+	"spawn:herring_roll",
+	"spawn:canned_herring",
+	"spawn:crab_boil_block",
+	"spawn:bluefish_slice",
+	"spawn:cooked_bluefish_slice",
+	"spawn:bluefish_roll"
+  ]
+}

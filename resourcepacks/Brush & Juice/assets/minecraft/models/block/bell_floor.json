@@ -1,0 +1,45 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made by CerealConJugo",
+	"textures": {
+		"bar": "block/bell_wood",
+		"stand": "block/bell_stand",
+		"particle": "block/bell_bottom"
+	},
+	"elements": [
+		{
+			"from": [2, 13, 7],
+			"to": [14, 15, 9],
+			"faces": {
+				"north": {"uv": [1, 2, 13, 4], "texture": "#bar"},
+				"south": {"uv": [13, 2, 1, 4], "texture": "#bar"},
+				"up": {"uv": [13, 2, 1, 0], "texture": "#bar"},
+				"down": {"uv": [14, 9, 2, 7], "texture": "#bar"}
+			}
+		},
+		{
+			"from": [14, 0, 6],
+			"to": [16, 16, 10],
+			"faces": {
+				"north": {"uv": [6, 0, 4, 16], "texture": "#stand"},
+				"east": {"uv": [0, 0, 4, 16], "texture": "#stand"},
+				"south": {"uv": [4, 0, 6, 16], "texture": "#stand"},
+				"west": {"uv": [0, 0, 4, 16], "texture": "#stand"},
+				"up": {"uv": [8, 12, 10, 16], "texture": "#stand", "cullface": "up"},
+				"down": {"uv": [8, 12, 6, 16], "texture": "#stand", "cullface": "down"}
+			}
+		},
+		{
+			"from": [0, 0, 6],
+			"to": [2, 16, 10],
+			"faces": {
+				"north": {"uv": [4, 0, 6, 16], "texture": "#stand"},
+				"east": {"uv": [0, 0, 4, 16], "texture": "#stand"},
+				"south": {"uv": [6, 0, 4, 16], "texture": "#stand"},
+				"west": {"uv": [0, 0, 4, 16], "texture": "#stand"},
+				"up": {"uv": [10, 12, 8, 16], "texture": "#stand", "cullface": "up"},
+				"down": {"uv": [6, 12, 8, 16], "texture": "#stand", "cullface": "down"}
+			}
+		}
+	]
+}

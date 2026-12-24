@@ -1,0 +1,7 @@
+{
+  "id": "antarchy:floppy_disks",
+  "type": "remi:group",
+  "contents": [
+    "antos:floppy_disk"
+  ]
+}

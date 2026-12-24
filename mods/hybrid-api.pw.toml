@@ -1,0 +1,13 @@
+name = "Hybrid API [HAPI]"
+filename = "hapi-neoforge-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5a0feb24c27ad239091b471ac9039464cbefbbb8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10069179
+project-id = 883374

@@ -1,0 +1,13 @@
+filename = 'blocky_rain-1.21.1-1.0.1.jar'
+name = 'Blocky Rain'
+side = 'both'
+
+[download]
+hash = '588daba30ee56ab48c89be399bb01e9e635ef333'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10066392
+project-id = 1845027

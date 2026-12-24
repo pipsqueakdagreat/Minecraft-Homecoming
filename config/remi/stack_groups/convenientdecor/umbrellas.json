@@ -1,0 +1,8 @@
+{
+  "id": "convenientdecor:umbrellas",
+  "type": "remi:group",
+  "contents": [
+    "#convenientdecor:functional_umbrellas",
+	"convenientdecor:broken_umbrella"
+  ]
+}

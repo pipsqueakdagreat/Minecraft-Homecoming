@@ -1,0 +1,17 @@
+{
+  "block.natures_spirit.cypress_button": "Leyland Cypress Button",
+  "block.natures_spirit.cypress_door": "Leyland Cypress Door",
+  "block.natures_spirit.cypress_fence": "Leyland Cypress Fence",
+  "block.natures_spirit.cypress_fence_gate": "Leyland Cypress Fence Gate",
+  "block.natures_spirit.cypress_hanging_sign": "Leyland Cypress Hanging Sign",
+  "block.natures_spirit.cypress_pressure_plate": "Leyland Cypress Pressure Plate",
+  "block.natures_spirit.cypress_sign": "Leyland Cypress Sign",
+  "block.natures_spirit.cypress_slab": "Leyland Cypress Slab",
+  "block.natures_spirit.cypress_stairs": "Leyland Cypress Stairs",
+  "block.natures_spirit.cypress_trapdoor": "Leyland Cypress Trapdoor",
+  "block.natures_spirit.stripped_cypress_log": "Stripped Leyland Cypress Log",
+  "block.natures_spirit.stripped_cypress_wood": "Stripped Leyland Cypress Wood",
+  
+  "item.natures_spirit.cypress_boat": "Leyland Cypress Boat",
+  "item.natures_spirit.cypress_chest_boat": "Leyland Cypress Boat with Chest"
+}

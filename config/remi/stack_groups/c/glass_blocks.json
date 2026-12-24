@@ -1,0 +1,10 @@
+{
+  "id": "c:glass_blocks",
+  "type": "remi:group",
+  "contents": [
+    "#c:glass_blocks"
+  ],
+  "exclusions": [
+    "#oreganized:crystal_glass"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "subterrous:gem_torches",
+  "type": "remi:group",
+  "contents": [
+    "subterrous:amethyst_torch",
+	"subterrous:citrine_torch",
+	"subterrous:quartz_torch",
+	"subterrous:emerald_torch",
+	"subterrous:lapis_torch",
+	"subterrous:diamond_torch"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "remi:tag",
+  "name": "Crystal Glass Blocks",
+  "id": "oreganized:crystal_glass",
+  "tag": "oreganized:crystal_glass",
+  "registry": "minecraft:item",
+  "enabled": true
+}

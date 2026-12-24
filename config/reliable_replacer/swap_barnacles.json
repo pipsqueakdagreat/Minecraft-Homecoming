@@ -1,0 +1,5 @@
+{
+  "inputs": ["biomesoplenty:barnacles"],
+  "output": "spawn:barnacle",
+  "randomize_properties": ["barnacles"]
+}

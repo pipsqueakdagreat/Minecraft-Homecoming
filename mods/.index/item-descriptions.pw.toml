@@ -1,0 +1,13 @@
+filename = 'item_descriptions-2.8.0+1.21.1-neoforge.jar'
+name = 'Item Descriptions'
+side = 'both'
+
+[download]
+hash = 'fd8df1a7398539d66ecbcf406d22b8408d2d4808'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8228839
+project-id = 1101501

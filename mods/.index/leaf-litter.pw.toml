@@ -1,0 +1,13 @@
+filename = 'leaflitter-1.0.0-neoforge-1.21.1.jar'
+name = 'Leaf Litter'
+side = 'both'
+
+[download]
+hash = 'e3f3c3026e447e15c098de37be7a8bd1b88e44d3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7620608
+project-id = 1461658

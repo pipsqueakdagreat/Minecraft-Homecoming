@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "subterrous:minecraft_block_glass_bulbs",
+  "tag": "subterrous:glass_bulbs",
+  "registry": "minecraft:block",
+  "enabled": true
+}

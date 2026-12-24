@@ -1,0 +1,8 @@
+{
+  "type": "remi:tag",
+  "name": "Nautilus Armor",
+  "id": "c:armors/nautilus",
+  "tag": "c:armors/nautilus",
+  "registry": "minecraft:item",
+  "enabled": true
+}

@@ -1,0 +1,8 @@
+{
+  "type": "remi:tag",
+  "name": "Heads",
+  "id": "minecraft:skulls",
+  "tag": "minecraft:skulls",
+  "registry": "minecraft:item",
+  "enabled": true
+}

@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "farmersdelight:wild_crops",
+  "tag": "farmersdelight:wild_crops",
+  "registry": "minecraft:item",
+  "enabled": true
+}

@@ -1,0 +1,13 @@
+filename = 'reliable_remover-3.9.4+1.21.1-neoforge.jar'
+name = 'Reliable Remover'
+side = 'both'
+
+[download]
+hash = 'bdcd6a794b5fc4a2b8f3230bd9c9ecef75792044a940e410a516968a03b0a0b87000183f0f1aa1973a653fada710253f3f6509fc96844480afef20dac82c3981'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/pLxsKvNt/versions/s6VYI2JD/reliable_remover-3.9.4%2B1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'pLxsKvNt'
+version = 's6VYI2JD'

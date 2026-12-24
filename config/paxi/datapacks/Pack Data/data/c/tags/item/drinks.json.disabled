@@ -1,0 +1,22 @@
+{
+  "values": [
+    "bountifulfares:apple_cider_jar",
+	"bountifulfares:plum_cider_jar",
+	"bountifulfares:hoary_cider_jar",
+	"bountifulfares:elderberry_wine_bottle",
+	"bountifulfares:lapisberry_wine_bottle",
+	"bountifulfares:coconut_milk_bottle",
+	"bountifulfares:water_cup",
+	"bountifulfares:green_tea_bottle",
+	"bountifulfares:black_tea_bottle",
+	"bountifulfares:chamomile_tea_bottle",
+	"bountifulfares:honeysuckle_tea_bottle",
+	"bountifulfares:bellflower_tea_bottle",
+	"bountifulfares:torchflower_tea_bottle",
+	"bountifulfares:mead_bottle",
+	"windswept:pinecone_jam_bottle",
+	"windswept:lavender_tea",
+	"windswept_delights:wild_berry_juice",
+	"windswept:ginger_tea"
+  ]
+}

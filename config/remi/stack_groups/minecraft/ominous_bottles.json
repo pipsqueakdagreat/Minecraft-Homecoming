@@ -1,0 +1,7 @@
+{
+  "id": "minecraft:ominous_bottles",
+  "type": "remi:group",
+  "contents": [
+    "minecraft:ominous_bottle"
+  ]
+}

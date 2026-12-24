@@ -1,0 +1,15 @@
+{
+  "id": "minecraft:chiseled_copper",
+  "name": "Chiseled Copper Blocks",
+  "type": "remi:group",
+  "contents": [
+    "minecraft:chiseled_copper",
+	"minecraft:exposed_chiseled_copper",
+	"minecraft:weathered_chiseled_copper",
+	"minecraft:oxidized_chiseled_copper",
+	"minecraft:waxed_chiseled_copper",
+	"minecraft:waxed_exposed_chiseled_copper",
+	"minecraft:waxed_weathered_chiseled_copper",
+	"minecraft:waxed_oxidized_chiseled_copper"
+  ]
+}

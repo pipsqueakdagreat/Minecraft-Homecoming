@@ -1,0 +1,7 @@
+{
+  "id": "create:portable_fluid_interfaces",
+  "type": "remi:group",
+  "contents": [
+    "create:portable_fluid_interface"
+  ]
+}

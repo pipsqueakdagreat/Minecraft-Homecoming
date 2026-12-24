@@ -1,0 +1,9 @@
+{
+  "id": "oreganized:silver_bulbs",
+  "type": "remi:group",
+  "contents": [
+    "oreganized:silver_bulb",
+	"oreganized:blemished_silver_bulb",
+	"oreganized:tarnished_silver_bulb"
+  ]
+}

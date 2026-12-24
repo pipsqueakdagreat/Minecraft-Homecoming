@@ -1,0 +1,5 @@
+{
+  "id": "netherexp:grotesques",
+  "type": "remi:regex",
+  "regex": "netherexp:.*gargoyle.*"
+}

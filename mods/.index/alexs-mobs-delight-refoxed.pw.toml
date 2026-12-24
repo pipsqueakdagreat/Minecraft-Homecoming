@@ -1,0 +1,13 @@
+filename = 'alexsmobsdelight-neoforge-1.0.1.jar'
+name = "Alex's Mobs Delight Refoxed"
+side = 'both'
+
+[download]
+hash = 'ad5879fe8b3e97a8305c66d085a88bd3334d2580'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9710058
+project-id = 1806738

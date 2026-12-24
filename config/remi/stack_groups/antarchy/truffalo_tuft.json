@@ -1,0 +1,8 @@
+{
+  "type": "remi:tag",
+  "id": "antarchy:truffalo_tuft",
+  "tag": "antarchy:truffalo_tuft",
+  "registry": "minecraft:item",
+  "name": "Truffalo Tufts",
+  "enabled": true
+}

@@ -1,0 +1,13 @@
+name = "Shadow Drop"
+filename = "shadowdrop-3.0.4+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c8038a3bdf64fd3b070915b961f4afb8bde6149b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9221053
+project-id = 1490601

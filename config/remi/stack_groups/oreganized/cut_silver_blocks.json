@@ -1,0 +1,9 @@
+{
+  "id": "oreganized:cut_silver_blocks",
+  "type": "remi:group",
+  "contents": [
+    "oreganized:cut_silver",
+	"oreganized:blemished_cut_silver",
+	"oreganized:tarnished_cut_silver"
+  ]
+}

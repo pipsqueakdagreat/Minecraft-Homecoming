@@ -1,0 +1,13 @@
+name = "MNS - Moog's Nether Structures"
+filename = "MoogsNetherStructures-universal-1.21-3.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "35759ad92b8536ea2bd44d38d2e54211daa3a813"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10471703
+project-id = 967466

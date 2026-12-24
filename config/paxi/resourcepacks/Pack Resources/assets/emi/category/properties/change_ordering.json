@@ -1,0 +1,29 @@
+{
+  "farmersdelight:cooking": {
+    "order": -801
+  },
+  "minersdelight:copper_pot_cooking": {
+    "order": -801
+  },
+  "dungeonsdelight:monster_cooking": {
+    "order": -801
+  },
+  "jeed:effects": {
+    "order": 998
+  },
+  "emi:info": {
+    "order": 999
+  },
+  "emi:tags": {
+    "order": 1000
+  },
+  "remi:item_tags": {
+    "order": 1001
+  },
+  "remi:block_tags": {
+    "order": 1002
+  },
+  "remi:entity_type_tags": {
+    "order": 1003
+  }
+}

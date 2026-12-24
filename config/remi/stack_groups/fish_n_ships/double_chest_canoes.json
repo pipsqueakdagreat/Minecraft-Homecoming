@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "fish_n_ships:double_chest_canoes",
+  "tag": "fish_n_ships:double_chest_canoes",
+  "registry": "minecraft:item",
+  "enabled": true
+}

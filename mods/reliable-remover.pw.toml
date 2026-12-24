@@ -1,0 +1,13 @@
+name = "Reliable Remover"
+filename = "reliable_remover-3.9.4-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d2e47532666a0fc983e9d527ede9e79d8dd3e40b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9806737
+project-id = 1420447

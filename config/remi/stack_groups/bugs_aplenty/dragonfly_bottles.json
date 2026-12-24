@@ -1,0 +1,5 @@
+{
+  "id": "bugs_aplenty:dragonfly_bottles",
+  "type": "remi:regex",
+  "regex": "bugs_aplenty:.*dragonfly_bottle.*"
+}

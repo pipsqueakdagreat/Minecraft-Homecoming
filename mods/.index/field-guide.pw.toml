@@ -1,0 +1,13 @@
+filename = 'fieldguide-1.27.0-1.21.1-neoforge.jar'
+name = 'Field Guide'
+side = 'both'
+
+[download]
+hash = '06fad9586043a8b6bd170eda5248bc2d946031ed'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9976491
+project-id = 1470590

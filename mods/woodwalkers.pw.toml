@@ -1,0 +1,13 @@
+name = "Woodwalkers"
+filename = "walkers-5.8.13.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e55e5c3c3cc6ab838479c372e1ea135fe32b9587"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8753263
+project-id = 868922

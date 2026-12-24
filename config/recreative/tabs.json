@@ -1,0 +1,1873 @@
+[
+  {
+    "action": "remove_tab",
+    "tab": [
+      "vanillabackport:vanilla_backport",
+      "subterrous:subterrous_compatibility",
+      "netherexp:mod_compat",
+      "everycomp:everycomp",
+      "spawn:spawn_eggs",
+      "peaceless:item_group",
+      "blocky_rain:blocky_rain"
+    ],
+    "remove_items": [],
+    "add_items": [],
+    "order": []
+  },
+  {
+    "action": "tab_order",
+    "tab": [],
+    "remove_items": [],
+    "add_items": [],
+    "order": [
+      "minecraft:building_blocks",
+      "minecraft:colored_blocks",
+      "minecraft:natural_blocks",
+      "minecraft:functional_blocks",
+      "minecraft:redstone_blocks",
+      "minecraft:hotbar",
+      "minecraft:search",
+      "minecraft:tools_and_utilities",
+      "minecraft:combat",
+      "minecraft:food_and_drinks",
+      "minecraft:ingredients",
+      "minecraft:spawn_eggs",
+      "minecraft:op_blocks",
+      "minecraft:inventory",
+      "supplementaries:supplementaries",
+      "another_furniture:another_furniture",
+      "decorative_blocks:general",
+      "tanukidecor:tab",
+      "convenientdecor:convenient_decor",
+      "biomesoplenty:main",
+      "natures_spirit:ns_item_group",
+      "farmersdelight:farmersdelight",
+      "mynethersdelight:main",
+      "minersdelight:minersdelight",
+      "farmersrespite:farmersrespite",
+      "alexsmobs:alexsmobs",
+      "alexsmobsdelight:alexsmobsdelight",
+      "alexscaves:magnetic_caves",
+      "alexscaves:primordial_caves",
+      "alexscaves:toxic_caves",
+      "alexscaves:abyssal_chasm",
+      "alexscaves:forlorn_hollows",
+      "alexscaves:candy_cavity",
+      "subterrous:subterrous",
+      "create:base",
+      "create:palettes",
+      "simulated:main_tab",
+      "spawn:item_group",
+      "species:species",
+      "species:species_trinkets",
+      "etcetera:item_group",
+      "artifacts:main",
+      "fish_n_ships:fish_n_ships",
+      "mutantmonsters:main",
+      "mushroomquest:mushroom_quest",
+      "cropcritters:cropcritters_tab",
+      "antarchy:antarchy",
+      "netherexp:soul_sand_valley",
+      "netherexp:crimson_forest",
+      "netherexp:warped_forest",
+      "netherexp:basalt_deltas",
+      "netherexp:nether_wastes",
+      "vanillabackport:vanilla_backport",
+      "spawn:spawn_eggs",
+      "peaceless:item_group",
+      "blocky_rain:blocky_rain",
+      "everycomp:everycomp",
+      "subterrous:subterrous_compatibility",
+      "netherexp:mod_compat"
+    ]
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "farmersdelight:farmersdelight"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "natures_delight:desert_turnip_crate",
+        "after": "farmersdelight:onion_crate"
+      },
+      {
+        "item": "everycomp:fd/spawn/date_cabinet",
+        "after": "farmersdelight:mangrove_cabinet"
+      },
+      {
+        "item": "everycomp:fd/minecraft/pale_oak_cabinet",
+        "after": "farmersdelight:cherry_cabinet"
+      },
+      {
+        "item": "everycomp:fd/minecraft/poplar_cabinet",
+        "after": "everycomp:fd/minecraft/pale_oak_cabinet"
+      },
+      {
+        "item": "everycomp:fd/spawn/rotten_cabinet",
+        "after": "farmersdelight:bamboo_cabinet"
+      },
+      {
+        "item": "natures_delight:redwood_cabinet",
+        "after": "everycomp:fd/spawn/rotten_cabinet"
+      },
+      {
+        "item": "natures_delight:sugi_cabinet",
+        "after": "natures_delight:redwood_cabinet"
+      },
+      {
+        "item": "natures_delight:wisteria_cabinet",
+        "after": "natures_delight:sugi_cabinet"
+      },
+      {
+        "item": "natures_delight:fir_cabinet",
+        "after": "natures_delight:wisteria_cabinet"
+      },
+      {
+        "item": "natures_delight:willow_cabinet",
+        "after": "natures_delight:fir_cabinet"
+      },
+      {
+        "item": "natures_delight:aspen_cabinet",
+        "after": "natures_delight:willow_cabinet"
+      },
+      {
+        "item": "natures_delight:maple_cabinet",
+        "after": "natures_delight:aspen_cabinet"
+      },
+      {
+        "item": "natures_delight:cypress_cabinet",
+        "after": "natures_delight:maple_cabinet"
+      },
+      {
+        "item": "natures_delight:olive_cabinet",
+        "after": "natures_delight:cypress_cabinet"
+      },
+      {
+        "item": "natures_delight:joshua_cabinet",
+        "after": "natures_delight:olive_cabinet"
+      },
+      {
+        "item": "natures_delight:ghaf_cabinet",
+        "after": "natures_delight:joshua_cabinet"
+      },
+      {
+        "item": "natures_delight:palo_verde_cabinet",
+        "after": "natures_delight:ghaf_cabinet"
+      },
+      {
+        "item": "natures_delight:coconut_cabinet",
+        "after": "natures_delight:palo_verde_cabinet"
+      },
+      {
+        "item": "natures_delight:cedar_cabinet",
+        "after": "natures_delight:coconut_cabinet"
+      },
+      {
+        "item": "natures_delight:larch_cabinet",
+        "after": "natures_delight:cedar_cabinet"
+      },
+      {
+        "item": "natures_delight:mahogany_cabinet",
+        "after": "natures_delight:larch_cabinet"
+      },
+      {
+        "item": "natures_delight:saxaul_cabinet",
+        "after": "natures_delight:mahogany_cabinet"
+      },
+      {
+        "item": "farmersdelight:rootwood_cabinet",
+        "after": "natures_delight:saxaul_cabinet"
+      },
+      {
+        "item": "farmersdelight:virid_cabinet",
+        "after": "farmersdelight:rootwood_cabinet"
+      },
+      {
+        "item": "farmersdelight:golden_knife",
+        "after": "farmersdelight:iron_knife"
+      },
+      {
+        "item": "oreganized:electrum_knife",
+        "after": "farmersdelight:diamond_knife"
+      },
+      {
+        "item": "farmersdelight:wolfram_knife",
+        "after": "oreganized:electrum_knife"
+      },
+      {
+        "item": "natures_delight:shiitake_mushroom_colony",
+        "after": "farmersdelight:red_mushroom_colony"
+      },
+      {
+        "item": "natures_delight:manakish",
+        "after": "farmersdelight:rice_roll_medley_block"
+      },
+      {
+        "item": "natures_delight:manakish_slice",
+        "after": "natures_delight:manakish"
+      },
+      {
+        "item": "natures_delight:alfredo_pasta",
+        "after": "natures_delight:manakish_slice"
+      },
+      {
+        "item": "natures_delight:turnip_tagine",
+        "after": "natures_delight:alfredo_pasta"
+      },
+      {
+        "item": "natures_delight:coconut_sauce",
+        "after": "natures_delight:turnip_tagine"
+      },
+      {
+        "item": "natures_delight:sweet_and_savory_saute",
+        "after": "natures_delight:coconut_sauce"
+      },
+      {
+        "item": "natures_delight:fafaru",
+        "after": "natures_delight:sweet_and_savory_saute"
+      },
+      {
+        "item": "natures_delight:coconut_pancakes",
+        "after": "natures_delight:fafaru"
+      },
+      {
+        "item": "natures_delight:coconut_bread",
+        "after": "natures_delight:coconut_pancakes"
+      },
+      {
+        "item": "natures_delight:cocada",
+        "after": "natures_delight:coconut_bread"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "alexscaves:forlorn_hollows"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "supplementaries:alexscaves/cannon_boat_thornwood",
+        "after": "alexscaves:thornwood_chest_boat"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "supplementaries:supplementaries"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "blocky_rain:sulfuric_sconce",
+        "after": "supplementaries:sconce_lever"
+      },
+      {
+        "item": "blocky_rain:frost_sconce",
+        "after": "blocky_rain:sulfuric_sconce"
+      },
+      {
+        "item": "suppsquared:copper_lantern",
+        "after": "supplementaries:stone_lamp"
+      },
+      {
+        "item": "suppsquared:crimson_lantern",
+        "after": "suppsquared:copper_lantern"
+      },
+      {
+        "item": "suppsquared:metal_frame",
+        "after": "supplementaries:timber_frame"
+      },
+      {
+        "item": "suppsquared:item_shelf_spruce",
+        "after": "supplementaries:item_shelf"
+      },
+      {
+        "item": "suppsquared:item_shelf_birch",
+        "after": "suppsquared:item_shelf_spruce"
+      },
+      {
+        "item": "suppsquared:item_shelf_jungle",
+        "after": "suppsquared:item_shelf_birch"
+      },
+      {
+        "item": "suppsquared:item_shelf_acacia",
+        "after": "suppsquared:item_shelf_jungle"
+      },
+      {
+        "item": "suppsquared:item_shelf_dark_oak",
+        "after": "suppsquared:item_shelf_acacia"
+      },
+      {
+        "item": "suppsquared:item_shelf_mangrove",
+        "after": "suppsquared:item_shelf_dark_oak"
+      },
+      {
+        "item": "suppsquared:item_shelf_cherry",
+        "after": "suppsquared:item_shelf_mangrove"
+      },
+      {
+        "item": "suppsquared:spawn/item_shelf_date",
+        "after": "suppsquared:item_shelf_cherry"
+      },
+      {
+        "item": "suppsquared:item_shelf_pale_oak",
+        "after": "suppsquared:spawn/item_shelf_date"
+      },
+      {
+        "item": "suppsquared:item_shelf_poplar",
+        "after": "suppsquared:item_shelf_pale_oak"
+      },
+      {
+        "item": "suppsquared:item_shelf_bamboo",
+        "after": "suppsquared:item_shelf_poplar"
+      },
+      {
+        "item": "suppsquared:spawn/item_shelf_rotten",
+        "after": "suppsquared:item_shelf_bamboo"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_redwood",
+        "after": "suppsquared:spawn/item_shelf_rotten"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_sugi",
+        "after": "suppsquared:natures_spirit/item_shelf_redwood"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_wisteria",
+        "after": "suppsquared:natures_spirit/item_shelf_sugi"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_fir",
+        "after": "suppsquared:natures_spirit/item_shelf_wisteria"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_willow",
+        "after": "suppsquared:natures_spirit/item_shelf_fir"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_aspen",
+        "after": "suppsquared:natures_spirit/item_shelf_willow"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_maple",
+        "after": "suppsquared:natures_spirit/item_shelf_aspen"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_cypress",
+        "after": "suppsquared:natures_spirit/item_shelf_maple"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_olive",
+        "after": "suppsquared:natures_spirit/item_shelf_cypress"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_joshua",
+        "after": "suppsquared:natures_spirit/item_shelf_olive"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_ghaf",
+        "after": "suppsquared:natures_spirit/item_shelf_joshua"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_palo_verde",
+        "after": "suppsquared:natures_spirit/item_shelf_ghaf"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_coconut",
+        "after": "suppsquared:natures_spirit/item_shelf_palo_verde"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_cedar",
+        "after": "suppsquared:natures_spirit/item_shelf_coconut"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_larch",
+        "after": "suppsquared:natures_spirit/item_shelf_cedar"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_mahogany",
+        "after": "suppsquared:natures_spirit/item_shelf_larch"
+      },
+      {
+        "item": "suppsquared:natures_spirit/item_shelf_saxaul",
+        "after": "suppsquared:natures_spirit/item_shelf_mahogany"
+      },
+      {
+        "item": "suppsquared:subterrous/item_shelf_rootwood",
+        "after": "suppsquared:natures_spirit/item_shelf_saxaul"
+      },
+      {
+        "item": "suppsquared:subterrous/item_shelf_virid",
+        "after": "suppsquared:subterrous/item_shelf_rootwood"
+      },
+      {
+        "item": "suppsquared:item_shelf_crimson",
+        "after": "suppsquared:subterrous/item_shelf_virid"
+      },
+      {
+        "item": "suppsquared:item_shelf_warped",
+        "after": "suppsquared:item_shelf_crimson"
+      },
+      {
+        "item": "suppsquared:alexscaves/item_shelf_pewen",
+        "after": "suppsquared:item_shelf_warped"
+      },
+      {
+        "item": "suppsquared:alexscaves/item_shelf_thornwood",
+        "after": "suppsquared:alexscaves/item_shelf_pewen"
+      },
+      {
+        "item": "suppsquared:mynethersdelight/item_shelf_powdery",
+        "after": "suppsquared:alexscaves/item_shelf_thornwood"
+      },
+      {
+        "item": "suppsquared:biomesoplenty/item_shelf_fir",
+        "after": "suppsquared:mynethersdelight/item_shelf_powdery"
+      },
+      {
+        "item": "suppsquared:biomesoplenty/item_shelf_pine",
+        "after": "suppsquared:biomesoplenty/item_shelf_fir"
+      },
+      {
+        "item": "suppsquared:biomesoplenty/item_shelf_maple",
+        "after": "suppsquared:biomesoplenty/item_shelf_pine"
+      },
+      {
+        "item": "suppsquared:biomesoplenty/item_shelf_redwood",
+        "after": "suppsquared:biomesoplenty/item_shelf_maple"
+      },
+      {
+        "item": "suppsquared:biomesoplenty/item_shelf_mahogany",
+        "after": "suppsquared:biomesoplenty/item_shelf_redwood"
+      },
+      {
+        "item": "suppsquared:biomesoplenty/item_shelf_jacaranda",
+        "after": "suppsquared:biomesoplenty/item_shelf_mahogany"
+      },
+      {
+        "item": "suppsquared:biomesoplenty/item_shelf_palm",
+        "after": "suppsquared:biomesoplenty/item_shelf_jacaranda"
+      },
+      {
+        "item": "suppsquared:biomesoplenty/item_shelf_willow",
+        "after": "suppsquared:biomesoplenty/item_shelf_palm"
+      },
+      {
+        "item": "suppsquared:biomesoplenty/item_shelf_dead",
+        "after": "suppsquared:biomesoplenty/item_shelf_willow"
+      },
+      {
+        "item": "suppsquared:biomesoplenty/item_shelf_magic",
+        "after": "suppsquared:biomesoplenty/item_shelf_dead"
+      },
+      {
+        "item": "suppsquared:biomesoplenty/item_shelf_umbran",
+        "after": "suppsquared:biomesoplenty/item_shelf_magic"
+      },
+      {
+        "item": "suppsquared:biomesoplenty/item_shelf_hellbark",
+        "after": "suppsquared:biomesoplenty/item_shelf_umbran"
+      },
+      {
+        "item": "suppsquared:biomesoplenty/item_shelf_empyreal",
+        "after": "suppsquared:biomesoplenty/item_shelf_hellbark"
+      },
+      {
+        "item": "suppsquared:antarchy/item_shelf_ouranwood",
+        "after": "suppsquared:biomesoplenty/item_shelf_empyreal"
+      },
+      {
+        "item": "suppsquared:antarchy/item_shelf_cranberry",
+        "after": "suppsquared:antarchy/item_shelf_ouranwood"
+      },
+      {
+        "item": "suppsquared:antarchy/item_shelf_peach",
+        "after": "suppsquared:antarchy/item_shelf_cranberry"
+      },
+      {
+        "item": "suppsquared:antarchy/item_shelf_nadir",
+        "after": "suppsquared:antarchy/item_shelf_peach"
+      },
+      {
+        "item": "suppsquared:antarchy/item_shelf_royal",
+        "after": "suppsquared:antarchy/item_shelf_nadir"
+      },
+      {
+        "item": "suppsquared:antarchy/item_shelf_truffalo",
+        "after": "suppsquared:antarchy/item_shelf_royal"
+      },
+      {
+        "item": "suppsquared:iron_plaque",
+        "after": "suppsquared:antarchy/item_shelf_truffalo"
+      },
+      {
+        "item": "suppsquared:copper_plaque",
+        "after": "suppsquared:iron_plaque"
+      },
+      {
+        "item": "suppsquared:gold_plaque",
+        "after": "suppsquared:copper_plaque"
+      },
+      {
+        "item": "suppsquared:sack_white",
+        "after": "supplementaries:sack"
+      },
+      {
+        "item": "suppsquared:sack_light_gray",
+        "after": "suppsquared:sack_white"
+      },
+      {
+        "item": "suppsquared:sack_gray",
+        "after": "suppsquared:sack_light_gray"
+      },
+      {
+        "item": "suppsquared:sack_black",
+        "after": "suppsquared:sack_gray"
+      },
+      {
+        "item": "suppsquared:sack_brown",
+        "after": "suppsquared:sack_black"
+      },
+      {
+        "item": "suppsquared:sack_red",
+        "after": "suppsquared:sack_brown"
+      },
+      {
+        "item": "suppsquared:sack_orange",
+        "after": "suppsquared:sack_red"
+      },
+      {
+        "item": "suppsquared:sack_yellow",
+        "after": "suppsquared:sack_orange"
+      },
+      {
+        "item": "suppsquared:sack_lime",
+        "after": "suppsquared:sack_yellow"
+      },
+      {
+        "item": "suppsquared:sack_green",
+        "after": "suppsquared:sack_lime"
+      },
+      {
+        "item": "suppsquared:sack_cyan",
+        "after": "suppsquared:sack_green"
+      },
+      {
+        "item": "suppsquared:sack_light_blue",
+        "after": "suppsquared:sack_cyan"
+      },
+      {
+        "item": "suppsquared:sack_blue",
+        "after": "suppsquared:sack_light_blue"
+      },
+      {
+        "item": "suppsquared:sack_purple",
+        "after": "suppsquared:sack_blue"
+      },
+      {
+        "item": "suppsquared:sack_magenta",
+        "after": "suppsquared:sack_purple"
+      },
+      {
+        "item": "suppsquared:sack_pink",
+        "after": "suppsquared:sack_magenta"
+      },
+      {
+        "item": "supplementaries:bunting_white",
+        "after": "supplementaries:slidy_block"
+      },
+      {
+        "item": "supplementaries:bunting_light_gray",
+        "after": "supplementaries:bunting_white"
+      },
+      {
+        "item": "supplementaries:bunting_gray",
+        "after": "supplementaries:bunting_light_gray"
+      },
+      {
+        "item": "supplementaries:bunting_black",
+        "after": "supplementaries:bunting_gray"
+      },
+      {
+        "item": "supplementaries:bunting_brown",
+        "after": "supplementaries:bunting_black"
+      },
+      {
+        "item": "supplementaries:bunting_red",
+        "after": "supplementaries:bunting_brown"
+      },
+      {
+        "item": "supplementaries:bunting_orange",
+        "after": "supplementaries:bunting_red"
+      },
+      {
+        "item": "supplementaries:bunting_yellow",
+        "after": "supplementaries:bunting_orange"
+      },
+      {
+        "item": "supplementaries:bunting_lime",
+        "after": "supplementaries:bunting_yellow"
+      },
+      {
+        "item": "supplementaries:bunting_green",
+        "after": "supplementaries:bunting_lime"
+      },
+      {
+        "item": "supplementaries:bunting_cyan",
+        "after": "supplementaries:bunting_green"
+      },
+      {
+        "item": "supplementaries:bunting_light_blue",
+        "after": "supplementaries:bunting_cyan"
+      },
+      {
+        "item": "supplementaries:bunting_blue",
+        "after": "supplementaries:bunting_light_blue"
+      },
+      {
+        "item": "supplementaries:bunting_purple",
+        "after": "supplementaries:bunting_blue"
+      },
+      {
+        "item": "supplementaries:bunting_magenta",
+        "after": "supplementaries:bunting_purple"
+      },
+      {
+        "item": "supplementaries:bunting_pink",
+        "after": "supplementaries:bunting_magenta"
+      },
+      {
+        "item": "suppsquared:heavy_key",
+        "after": "supplementaries:key"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "species:species"
+    ],
+    "name": "Species \u0026 Peaceless",
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "peaceless:harpy_spawn_egg",
+        "after": "species:flaminco_spawn_egg"
+      },
+      {
+        "item": "peaceless:harpy_foot",
+        "after": "peaceless:harpy_spawn_egg"
+      },
+      {
+        "item": "peaceless:shade_spawn_egg",
+        "after": "peaceless:harpy_foot"
+      },
+      {
+        "item": "peaceless:shrapin_spawn_egg",
+        "after": "peaceless:shade_spawn_egg"
+      },
+      {
+        "item": "peaceless:shrapin_scute",
+        "after": "peaceless:shrapin_spawn_egg"
+      },
+      {
+        "item": "peaceless:shrapin_scute_block",
+        "after": "peaceless:shrapin_scute"
+      },
+      {
+        "item": "peaceless:scatterer",
+        "after": "peaceless:shrapin_scute_block"
+      },
+      {
+        "item": "peaceless:mimic_spawn_egg",
+        "after": "peaceless:scatterer"
+      },
+      {
+        "item": "peaceless:mimic_bucket",
+        "after": "peaceless:mimic_spawn_egg"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "create:palettes"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "create:white_seat",
+        "after": "create:copycat_panel"
+      },
+      {
+        "item": "create:light_gray_seat",
+        "after": "create:white_seat"
+      },
+      {
+        "item": "create:gray_seat",
+        "after": "create:light_gray_seat"
+      },
+      {
+        "item": "create:black_seat",
+        "after": "create:gray_seat"
+      },
+      {
+        "item": "create:brown_seat",
+        "after": "create:black_seat"
+      },
+      {
+        "item": "create:orange_seat",
+        "after": "create:red_seat"
+      },
+      {
+        "item": "create:yellow_seat",
+        "after": "create:orange_seat"
+      },
+      {
+        "item": "create:lime_seat",
+        "after": "create:yellow_seat"
+      },
+      {
+        "item": "create:green_seat",
+        "after": "create:lime_seat"
+      },
+      {
+        "item": "create:cyan_seat",
+        "after": "create:green_seat"
+      },
+      {
+        "item": "create:light_blue_seat",
+        "after": "create:cyan_seat"
+      },
+      {
+        "item": "create:blue_seat",
+        "after": "create:light_blue_seat"
+      },
+      {
+        "item": "create:purple_seat",
+        "after": "create:blue_seat"
+      },
+      {
+        "item": "create:magenta_seat",
+        "after": "create:purple_seat"
+      },
+      {
+        "item": "create:pink_seat",
+        "after": "create:magenta_seat"
+      },
+      {
+        "item": "everycomp:c/spawn/date_window",
+        "after": "create:mangrove_window"
+      },
+      {
+        "item": "create:cherry_window",
+        "after": "everycomp:c/spawn/date_window"
+      },
+      {
+        "item": "everycomp:c/minecraft/pale_oak_window",
+        "after": "create:cherry_window"
+      },
+      {
+        "item": "everycomp:c/minecraft/poplar_window",
+        "after": "everycomp:c/minecraft/pale_oak_window"
+      },
+      {
+        "item": "create:bamboo_window",
+        "after": "everycomp:c/minecraft/poplar_window"
+      },
+      {
+        "item": "everycomp:c/spawn/rotten_window",
+        "after": "create:bamboo_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/redwood_window",
+        "after": "everycomp:c/spawn/rotten_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/sugi_window",
+        "after": "everycomp:c/natures_spirit/redwood_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/wisteria_window",
+        "after": "everycomp:c/natures_spirit/sugi_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/fir_window",
+        "after": "everycomp:c/natures_spirit/wisteria_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/willow_window",
+        "after": "everycomp:c/natures_spirit/fir_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/aspen_window",
+        "after": "everycomp:c/natures_spirit/willow_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/maple_window",
+        "after": "everycomp:c/natures_spirit/aspen_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/cypress_window",
+        "after": "everycomp:c/natures_spirit/maple_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/olive_window",
+        "after": "everycomp:c/natures_spirit/cypress_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/joshua_window",
+        "after": "everycomp:c/natures_spirit/olive_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/ghaf_window",
+        "after": "everycomp:c/natures_spirit/joshua_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/palo_verde_window",
+        "after": "everycomp:c/natures_spirit/ghaf_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/coconut_window",
+        "after": "everycomp:c/natures_spirit/palo_verde_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/cedar_window",
+        "after": "everycomp:c/natures_spirit/coconut_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/larch_window",
+        "after": "everycomp:c/natures_spirit/cedar_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/mahogany_window",
+        "after": "everycomp:c/natures_spirit/larch_window"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/saxaul_window",
+        "after": "everycomp:c/natures_spirit/mahogany_window"
+      },
+      {
+        "item": "everycomp:c/alexscaves/pewen_window",
+        "after": "create:warped_window"
+      },
+      {
+        "item": "everycomp:c/alexscaves/thornwood_window",
+        "after": "everycomp:c/alexscaves/pewen_window"
+      },
+      {
+        "item": "everycomp:c/mynethersdelight/powdery_window",
+        "after": "everycomp:c/alexscaves/thornwood_window"
+      },
+      {
+        "item": "everycomp:c/spawn/date_window_pane",
+        "after": "create:mangrove_window_pane"
+      },
+      {
+        "item": "create:cherry_window_pane",
+        "after": "everycomp:c/spawn/date_window_pane"
+      },
+      {
+        "item": "everycomp:c/minecraft/pale_oak_window_pane",
+        "after": "create:cherry_window_pane"
+      },
+      {
+        "item": "everycomp:c/minecraft/poplar_window_pane",
+        "after": "everycomp:c/minecraft/pale_oak_window_pane"
+      },
+      {
+        "item": "create:bamboo_window_pane",
+        "after": "everycomp:c/minecraft/poplar_window_pane"
+      },
+      {
+        "item": "everycomp:c/spawn/rotten_window_pane",
+        "after": "create:bamboo_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/redwood_window_pane",
+        "after": "everycomp:c/spawn/rotten_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/sugi_window_pane",
+        "after": "everycomp:c/natures_spirit/redwood_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/wisteria_window_pane",
+        "after": "everycomp:c/natures_spirit/sugi_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/fir_window_pane",
+        "after": "everycomp:c/natures_spirit/wisteria_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/willow_window_pane",
+        "after": "everycomp:c/natures_spirit/fir_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/aspen_window_pane",
+        "after": "everycomp:c/natures_spirit/willow_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/maple_window_pane",
+        "after": "everycomp:c/natures_spirit/aspen_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/cypress_window_pane",
+        "after": "everycomp:c/natures_spirit/maple_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/olive_window_pane",
+        "after": "everycomp:c/natures_spirit/cypress_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/joshua_window_pane",
+        "after": "everycomp:c/natures_spirit/olive_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/ghaf_window_pane",
+        "after": "everycomp:c/natures_spirit/joshua_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/palo_verde_window_pane",
+        "after": "everycomp:c/natures_spirit/ghaf_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/coconut_window_pane",
+        "after": "everycomp:c/natures_spirit/palo_verde_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/cedar_window_pane",
+        "after": "everycomp:c/natures_spirit/coconut_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/larch_window_pane",
+        "after": "everycomp:c/natures_spirit/cedar_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/mahogany_window_pane",
+        "after": "everycomp:c/natures_spirit/larch_window_pane"
+      },
+      {
+        "item": "everycomp:c/natures_spirit/saxaul_window_pane",
+        "after": "everycomp:c/natures_spirit/mahogany_window_pane"
+      },
+      {
+        "item": "everycomp:c/mynethersdelight/powdery_window_pane",
+        "after": "everycomp:c/alexscaves/thornwood_window_pane"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:building_blocks"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "minecraft:stripped_pale_oak_log",
+        "after": "minecraft:pale_oak_log"
+      },
+      {
+        "item": "minecraft:pale_oak_planks",
+        "after": "minecraft:stripped_pale_oak_log"
+      },
+      {
+        "item": "minecraft:pale_oak_fence",
+        "after": "minecraft:pale_oak_planks"
+      },
+      {
+        "item": "minecraft:pale_oak_door",
+        "after": "minecraft:pale_oak_fence"
+      },
+      {
+        "item": "minecraft:pale_oak_pressure_plate",
+        "after": "minecraft:pale_oak_door"
+      },
+      {
+        "item": "minecraft:pale_oak_button",
+        "after": "minecraft:pale_oak_pressure_plate"
+      },
+      {
+        "item": "minecraft:poplar_log",
+        "after": "minecraft:pale_oak_button"
+      },
+      {
+        "item": "minecraft:stripped_poplar_log",
+        "after": "minecraft:poplar_log"
+      },
+      {
+        "item": "minecraft:poplar_planks",
+        "after": "minecraft:stripped_poplar_log"
+      },
+      {
+        "item": "minecraft:poplar_fence",
+        "after": "minecraft:poplar_planks"
+      },
+      {
+        "item": "minecraft:poplar_door",
+        "after": "minecraft:poplar_fence"
+      },
+      {
+        "item": "minecraft:poplar_pressure_plate",
+        "after": "minecraft:poplar_door"
+      },
+      {
+        "item": "minecraft:poplar_button",
+        "after": "minecraft:poplar_pressure_plate"
+      },
+      {
+        "item": "minecraft:cracked_stone_bricks",
+        "after": "minecraft:stone_bricks"
+      },
+      {
+        "item": "minecraft:chiseled_stone_bricks",
+        "after": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "item": "minecraft:mossy_stone_bricks",
+        "after": "minecraft:chiseled_stone_bricks"
+      },
+      {
+        "item": "oreganized:dark_grimstone_spyre_fence",
+        "after": "oreganized:dark_grimstone_spyre"
+      },
+      {
+        "item": "oreganized:pale_grimstone_spyre_fence",
+        "after": "oreganized:pale_grimstone_spyre"
+      },
+      {
+        "item": "subterrous:polished_andesite_bricks",
+        "after": "minecraft:polished_andesite"
+      },
+      {
+        "item": "subterrous:andesite_pillar",
+        "after": "subterrous:polished_andesite_bricks"
+      },
+      {
+        "item": "natures_spirit:cracked_travertine_bricks",
+        "after": "natures_spirit:mossy_travertine_bricks"
+      },
+      {
+        "item": "natures_spirit:cracked_travertine_tiles",
+        "after": "natures_spirit:travertine_tiles"
+      },
+      {
+        "item": "natures_spirit:cracked_chert_bricks",
+        "after": "natures_spirit:chert_bricks"
+      },
+      {
+        "item": "minecraft:resin_bricks",
+        "after": "minecraft:mud_bricks"
+      },
+      {
+        "item": "minecraft:chiseled_resin_bricks",
+        "after": "minecraft:resin_bricks"
+      },
+      {
+        "item": "blocky_rain:polished_red_sand",
+        "after": "minecraft:cut_red_sandstone"
+      },
+      {
+        "item": "blocky_rain:red_sand_bricks",
+        "after": "blocky_rain:polished_red_sand"
+      },
+      {
+        "item": "blocky_rain:chiseled_red_sand_bricks",
+        "after": "blocky_rain:red_sand_bricks"
+      },
+      {
+        "item": "minecraft:cinnabar",
+        "after": "natures_spirit:cut_pink_sandstone"
+      },
+      {
+        "item": "minecraft:chiseled_cinnabar",
+        "after": "minecraft:cinnabar"
+      },
+      {
+        "item": "minecraft:polished_cinnabar",
+        "after": "minecraft:chiseled_cinnabar"
+      },
+      {
+        "item": "minecraft:cinnabar_bricks",
+        "after": "minecraft:polished_cinnabar"
+      },
+      {
+        "item": "minecraft:sulfur",
+        "after": "minecraft:cinnabar_bricks"
+      },
+      {
+        "item": "minecraft:chiseled_sulfur",
+        "after": "minecraft:sulfur"
+      },
+      {
+        "item": "minecraft:polished_sulfur",
+        "after": "minecraft:chiseled_sulfur"
+      },
+      {
+        "item": "minecraft:sulfur_bricks",
+        "after": "minecraft:polished_sulfur"
+      },
+      {
+        "item": "minecraft:copper_bars",
+        "after": "minecraft:copper_bulb"
+      },
+      {
+        "item": "minecraft:copper_chain",
+        "after": "minecraft:copper_bars"
+      },
+      {
+        "item": "minecraft:exposed_copper_bars",
+        "after": "minecraft:exposed_copper_bulb"
+      },
+      {
+        "item": "minecraft:exposed_copper_chain",
+        "after": "minecraft:exposed_copper_bars"
+      },
+      {
+        "item": "minecraft:weathered_copper_bars",
+        "after": "minecraft:weathered_copper_bulb"
+      },
+      {
+        "item": "minecraft:weathered_copper_chain",
+        "after": "minecraft:weathered_copper_bars"
+      },
+      {
+        "item": "minecraft:oxidized_copper_bars",
+        "after": "minecraft:oxidized_copper_bulb"
+      },
+      {
+        "item": "minecraft:oxidized_copper_chain",
+        "after": "minecraft:oxidized_copper_bars"
+      },
+      {
+        "item": "minecraft:waxed_copper_bars",
+        "after": "minecraft:waxed_copper_bulb"
+      },
+      {
+        "item": "minecraft:waxed_copper_chain",
+        "after": "minecraft:waxed_copper_bars"
+      },
+      {
+        "item": "minecraft:waxed_exposed_copper_bars",
+        "after": "minecraft:waxed_exposed_copper_bulb"
+      },
+      {
+        "item": "minecraft:waxed_exposed_copper_chain",
+        "after": "minecraft:waxed_exposed_copper_bars"
+      },
+      {
+        "item": "minecraft:waxed_weathered_copper_bars",
+        "after": "minecraft:waxed_weathered_copper_bulb"
+      },
+      {
+        "item": "minecraft:waxed_weathered_copper_chain",
+        "after": "minecraft:waxed_weathered_copper_bars"
+      },
+      {
+        "item": "minecraft:waxed_oxidized_copper_bars",
+        "after": "minecraft:waxed_oxidized_copper_bulb"
+      },
+      {
+        "item": "minecraft:waxed_oxidized_copper_chain",
+        "after": "minecraft:waxed_oxidized_copper_bars"
+      },
+      {
+        "item": "earthmobsmod:ruby_block",
+        "after": "oreganized:lead_door"
+      },
+      {
+        "item": "spawn:big_snail_shell",
+        "after": "earthmobsmod:ruby_block"
+      },
+      {
+        "item": "spawn:snail_shell_tiles",
+        "after": "spawn:big_snail_shell"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:ingredients"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "minecraft:brown_egg",
+        "after": "minecraft:egg"
+      },
+      {
+        "item": "minecraft:blue_egg",
+        "after": "minecraft:brown_egg"
+      },
+      {
+        "item": "etcetera:eggple",
+        "after": "spawn:booby_egg_shard"
+      },
+      {
+        "item": "etcetera:golden_eggple",
+        "after": "etcetera:eggple"
+      },
+      {
+        "item": "spawn:mucus",
+        "after": "minecraft:armadillo_scute"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:functional_blocks"
+    ],
+    "remove_items": [
+      "suppsquared:sack_pink",
+      "suppsquared:sack_magenta",
+      "suppsquared:sack_purple",
+      "suppsquared:sack_blue",
+      "suppsquared:sack_light_blue",
+      "suppsquared:sack_cyan",
+      "suppsquared:sack_green",
+      "suppsquared:sack_lime",
+      "suppsquared:sack_yellow",
+      "suppsquared:sack_orange",
+      "suppsquared:sack_red",
+      "suppsquared:sack_brown",
+      "suppsquared:sack_black",
+      "suppsquared:sack_gray",
+      "suppsquared:sack_light_gray",
+      "suppsquared:sack_white",
+      "supplementaries:bunting_white",
+      "suppsquared:metal_frame",
+      "suppsquared:spawn/item_shelf_date",
+      "suppsquared:spawn/item_shelf_rotten",
+      "suppsquared:alexscaves/item_shelf_thornwood",
+      "suppsquared:alexscaves/item_shelf_pewen",
+      "suppsquared:natures_spirit/item_shelf_saxaul",
+      "suppsquared:natures_spirit/item_shelf_mahogany",
+      "suppsquared:natures_spirit/item_shelf_larch",
+      "suppsquared:natures_spirit/item_shelf_cedar",
+      "suppsquared:natures_spirit/item_shelf_coconut",
+      "suppsquared:natures_spirit/item_shelf_palo_verde",
+      "suppsquared:natures_spirit/item_shelf_ghaf",
+      "suppsquared:natures_spirit/item_shelf_joshua",
+      "suppsquared:natures_spirit/item_shelf_olive",
+      "suppsquared:natures_spirit/item_shelf_cypress",
+      "suppsquared:natures_spirit/item_shelf_maple",
+      "suppsquared:natures_spirit/item_shelf_aspen",
+      "suppsquared:natures_spirit/item_shelf_willow",
+      "suppsquared:natures_spirit/item_shelf_fir",
+      "suppsquared:natures_spirit/item_shelf_wisteria",
+      "suppsquared:natures_spirit/item_shelf_sugi",
+      "suppsquared:natures_spirit/item_shelf_redwood",
+      "suppsquared:mynethersdelight/item_shelf_powdery",
+      "suppsquared:item_shelf_warped",
+      "suppsquared:item_shelf_crimson",
+      "suppsquared:item_shelf_bamboo",
+      "suppsquared:item_shelf_mangrove",
+      "suppsquared:item_shelf_dark_oak",
+      "suppsquared:item_shelf_cherry",
+      "suppsquared:item_shelf_acacia",
+      "suppsquared:item_shelf_jungle",
+      "suppsquared:item_shelf_birch",
+      "suppsquared:item_shelf_spruce",
+      "suppsquared:crimson_lantern",
+      "suppsquared:copper_lantern",
+      "suppsquared:gold_plaque",
+      "suppsquared:copper_plaque",
+      "suppsquared:iron_plaque",
+      "suppsquared:item_shelf_poplar",
+      "suppsquared:item_shelf_pale_oak",
+      "suppsquared:subterrous/item_shelf_virid",
+      "suppsquared:subterrous/item_shelf_rootwood",
+      "suppsquared:antarchy/item_shelf_truffalo",
+      "suppsquared:antarchy/item_shelf_royal",
+      "suppsquared:antarchy/item_shelf_nadir",
+      "suppsquared:antarchy/item_shelf_peach",
+      "suppsquared:antarchy/item_shelf_cranberry",
+      "suppsquared:antarchy/item_shelf_ouranwood",
+      "suppsquared:biomesoplenty/item_shelf_empyreal",
+      "suppsquared:biomesoplenty/item_shelf_hellbark",
+      "suppsquared:biomesoplenty/item_shelf_umbran",
+      "suppsquared:biomesoplenty/item_shelf_magic",
+      "suppsquared:biomesoplenty/item_shelf_dead",
+      "suppsquared:biomesoplenty/item_shelf_willow",
+      "suppsquared:biomesoplenty/item_shelf_palm",
+      "suppsquared:biomesoplenty/item_shelf_jacaranda",
+      "suppsquared:biomesoplenty/item_shelf_mahogany",
+      "suppsquared:biomesoplenty/item_shelf_redwood",
+      "suppsquared:biomesoplenty/item_shelf_maple",
+      "suppsquared:biomesoplenty/item_shelf_pine",
+      "suppsquared:biomesoplenty/item_shelf_fir"
+    ],
+    "add_items": [
+      {
+        "item": "subterrous:redstone_lantern",
+        "after": "minecraft:waxed_oxidized_copper_lantern"
+      },
+      {
+        "item": "heart_crystals:heart_lantern",
+        "after": "subterrous:redstone_lantern"
+      },
+      {
+        "item": "etcetera:light_bulb",
+        "after": "natures_spirit:pink_paper_lantern"
+      },
+      {
+        "item": "etcetera:tinted_light_bulb",
+        "after": "etcetera:light_bulb"
+      },
+      {
+        "item": "spawn:sunstone",
+        "after": "minecraft:waxed_oxidized_lightning_rod"
+      },
+      {
+        "item": "oreganized:silver_platter",
+        "after": "minecraft:glow_item_frame"
+      },
+      {
+        "item": "everycomp:vanillabackport/spawn/date_shelf",
+        "after": "minecraft:cherry_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/spawn/rotten_shelf",
+        "after": "minecraft:bamboo_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/redwood_shelf",
+        "after": "everycomp:vanillabackport/spawn/rotten_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/sugi_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/redwood_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/wisteria_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/sugi_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/fir_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/wisteria_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/willow_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/fir_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/aspen_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/willow_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/maple_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/aspen_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/cypress_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/maple_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/olive_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/cypress_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/joshua_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/olive_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/ghaf_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/joshua_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/palo_verde_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/ghaf_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/coconut_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/palo_verde_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/cedar_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/coconut_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/larch_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/cedar_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/mahogany_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/larch_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/natures_spirit/saxaul_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/mahogany_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/subterrous/rootwood_shelf",
+        "after": "everycomp:vanillabackport/natures_spirit/saxaul_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/subterrous/virid_shelf",
+        "after": "everycomp:vanillabackport/subterrous/rootwood_shelf"
+      },
+      {
+        "item": "everycomp:vanillabackport/mynethersdelight/powdery_shelf",
+        "after": "everycomp:vanillabackport/alexscaves/thornwood_shelf"
+      },
+      {
+        "item": "minecraft:pale_oak_sign",
+        "after": "spawn:date_sign"
+      },
+      {
+        "item": "minecraft:poplar_sign",
+        "after": "minecraft:pale_oak_sign"
+      },
+      {
+        "item": "oreganized:antiques_pile",
+        "after": "minecraft:waxed_oxidized_copper_chest"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:tools_and_utilities"
+    ],
+    "remove_items": [
+      "suppsquared:heavy_key",
+      "supplementaries:alexscaves/cannon_boat_pewen",
+      "supplementaries:alexscaves/cannon_boat_thornwood"
+    ],
+    "add_items": [
+      {
+        "item": "naturescompass:naturescompass",
+        "after": "minecraft:recovery_compass"
+      },
+      {
+        "item": "etcetera:turtle_raft",
+        "after": "supplementaries:natures_spirit/cannon_boat_saxaul"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "netherexp:soul_sand_valley"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "netherexp:grooved_black_ice",
+        "after": "netherexp:thin_black_ice"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:colored_blocks"
+    ],
+    "icon": "etcetera:iridescent_wool",
+    "remove_items": [
+      "suppsquared:sack_pink",
+      "suppsquared:sack_magenta",
+      "suppsquared:sack_purple",
+      "suppsquared:sack_blue",
+      "suppsquared:sack_light_blue",
+      "suppsquared:sack_cyan",
+      "suppsquared:sack_green",
+      "suppsquared:sack_lime",
+      "suppsquared:sack_yellow",
+      "suppsquared:sack_orange",
+      "suppsquared:sack_red",
+      "suppsquared:sack_brown",
+      "suppsquared:sack_black",
+      "suppsquared:sack_gray",
+      "suppsquared:sack_light_gray",
+      "suppsquared:sack_white",
+      "supplementaries:sack",
+      "supplementaries:bunting_pink",
+      "supplementaries:bunting_magenta",
+      "supplementaries:bunting_purple",
+      "supplementaries:bunting_blue",
+      "supplementaries:bunting_light_blue",
+      "supplementaries:bunting_cyan",
+      "supplementaries:bunting_green",
+      "supplementaries:bunting_lime",
+      "supplementaries:bunting_yellow",
+      "supplementaries:bunting_orange",
+      "supplementaries:bunting_red",
+      "supplementaries:bunting_brown",
+      "supplementaries:bunting_black",
+      "supplementaries:bunting_gray",
+      "supplementaries:bunting_light_gray",
+      "supplementaries:bunting_white"
+    ],
+    "add_items": [
+      {
+        "item": "bugs_aplenty:cobbled_terracotta",
+        "after": "minecraft:pink_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:red_cobbled_terracotta",
+        "after": "bugs_aplenty:cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:orange_cobbled_terracotta",
+        "after": "bugs_aplenty:red_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:yellow_cobbled_terracotta",
+        "after": "bugs_aplenty:orange_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:lime_cobbled_terracotta",
+        "after": "bugs_aplenty:yellow_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:light_blue_cobbled_terracotta",
+        "after": "bugs_aplenty:lime_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:cyan_cobbled_terracotta",
+        "after": "bugs_aplenty:light_blue_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:blue_cobbled_terracotta",
+        "after": "bugs_aplenty:cyan_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:magenta_cobbled_terracotta",
+        "after": "bugs_aplenty:blue_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:pink_cobbled_terracotta",
+        "after": "bugs_aplenty:magenta_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:purple_cobbled_terracotta",
+        "after": "bugs_aplenty:pink_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:brown_cobbled_terracotta",
+        "after": "bugs_aplenty:purple_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:white_cobbled_terracotta",
+        "after": "bugs_aplenty:brown_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:light_gray_cobbled_terracotta",
+        "after": "bugs_aplenty:white_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:gray_cobbled_terracotta",
+        "after": "bugs_aplenty:light_gray_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:black_cobbled_terracotta",
+        "after": "bugs_aplenty:gray_cobbled_terracotta"
+      },
+      {
+        "item": "bugs_aplenty:green_cobbled_terracotta",
+        "after": "bugs_aplenty:black_cobbled_terracotta"
+      },
+      {
+        "item": "etcetera:iridescent_glazed_terracotta",
+        "after": "oreganized:waxed_pink_concrete_powder"
+      },
+      {
+        "item": "minecraft:glass_pane",
+        "after": "oreganized:pink_crystal_glass"
+      },
+      {
+        "item": "spawn:clam_case_white",
+        "after": "oreganized:pink_crystal_glass_pane"
+      },
+      {
+        "item": "spawn:clam_case_yellow",
+        "after": "spawn:clam_case_white"
+      },
+      {
+        "item": "spawn:clam_case_red",
+        "after": "spawn:clam_case_yellow"
+      },
+      {
+        "item": "spawn:clam_case_purple",
+        "after": "spawn:clam_case_red"
+      },
+      {
+        "item": "minecraft:shulker_box",
+        "after": "spawn:clam_case_purple"
+      },
+      {
+        "item": "minecraft:white_cushion",
+        "after": "sleep_tight:hammock_pink"
+      },
+      {
+        "item": "minecraft:light_gray_cushion",
+        "after": "minecraft:white_cushion"
+      },
+      {
+        "item": "minecraft:gray_cushion",
+        "after": "minecraft:light_gray_cushion"
+      },
+      {
+        "item": "minecraft:black_cushion",
+        "after": "minecraft:gray_cushion"
+      },
+      {
+        "item": "minecraft:brown_cushion",
+        "after": "minecraft:black_cushion"
+      },
+      {
+        "item": "minecraft:red_cushion",
+        "after": "minecraft:brown_cushion"
+      },
+      {
+        "item": "minecraft:orange_cushion",
+        "after": "minecraft:red_cushion"
+      },
+      {
+        "item": "minecraft:yellow_cushion",
+        "after": "minecraft:orange_cushion"
+      },
+      {
+        "item": "minecraft:lime_cushion",
+        "after": "minecraft:yellow_cushion"
+      },
+      {
+        "item": "minecraft:green_cushion",
+        "after": "minecraft:lime_cushion"
+      },
+      {
+        "item": "minecraft:cyan_cushion",
+        "after": "minecraft:green_cushion"
+      },
+      {
+        "item": "minecraft:light_blue_cushion",
+        "after": "minecraft:cyan_cushion"
+      },
+      {
+        "item": "minecraft:blue_cushion",
+        "after": "minecraft:light_blue_cushion"
+      },
+      {
+        "item": "minecraft:purple_cushion",
+        "after": "minecraft:blue_cushion"
+      },
+      {
+        "item": "minecraft:magenta_cushion",
+        "after": "minecraft:purple_cushion"
+      },
+      {
+        "item": "minecraft:pink_cushion",
+        "after": "minecraft:magenta_cushion"
+      },
+      {
+        "item": "antarchy:white_truffalo_tuft",
+        "after": "slime_time:black_slime_block"
+      },
+      {
+        "item": "antarchy:orange_truffalo_tuft",
+        "after": "antarchy:white_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:magenta_truffalo_tuft",
+        "after": "antarchy:orange_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:light_blue_truffalo_tuft",
+        "after": "antarchy:magenta_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:yellow_truffalo_tuft",
+        "after": "antarchy:light_blue_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:lime_truffalo_tuft",
+        "after": "antarchy:yellow_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:pink_truffalo_tuft",
+        "after": "antarchy:lime_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:gray_truffalo_tuft",
+        "after": "antarchy:pink_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:light_gray_truffalo_tuft",
+        "after": "antarchy:gray_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:cyan_truffalo_tuft",
+        "after": "antarchy:light_gray_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:purple_truffalo_tuft",
+        "after": "antarchy:cyan_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:blue_truffalo_tuft",
+        "after": "antarchy:purple_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:brown_truffalo_tuft",
+        "after": "antarchy:blue_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:green_truffalo_tuft",
+        "after": "antarchy:brown_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:red_truffalo_tuft",
+        "after": "antarchy:green_truffalo_tuft"
+      },
+      {
+        "item": "antarchy:black_truffalo_tuft",
+        "after": "antarchy:red_truffalo_tuft"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:natural_blocks"
+    ],
+    "remove_items": [
+      "antarchy:black_truffalo_tuft",
+      "antarchy:red_truffalo_tuft",
+      "antarchy:green_truffalo_tuft",
+      "antarchy:brown_truffalo_tuft",
+      "antarchy:blue_truffalo_tuft",
+      "antarchy:purple_truffalo_tuft",
+      "antarchy:cyan_truffalo_tuft",
+      "antarchy:light_gray_truffalo_tuft",
+      "antarchy:gray_truffalo_tuft",
+      "antarchy:pink_truffalo_tuft",
+      "antarchy:lime_truffalo_tuft",
+      "antarchy:yellow_truffalo_tuft",
+      "antarchy:light_blue_truffalo_tuft",
+      "antarchy:magenta_truffalo_tuft",
+      "antarchy:orange_truffalo_tuft",
+      "antarchy:white_truffalo_tuft",
+      "bugs_aplenty:green_cobbled_terracotta",
+      "bugs_aplenty:black_cobbled_terracotta",
+      "bugs_aplenty:gray_cobbled_terracotta",
+      "bugs_aplenty:light_gray_cobbled_terracotta",
+      "bugs_aplenty:white_cobbled_terracotta",
+      "bugs_aplenty:brown_cobbled_terracotta",
+      "bugs_aplenty:purple_cobbled_terracotta",
+      "bugs_aplenty:pink_cobbled_terracotta",
+      "bugs_aplenty:magenta_cobbled_terracotta",
+      "bugs_aplenty:blue_cobbled_terracotta",
+      "bugs_aplenty:cyan_cobbled_terracotta",
+      "bugs_aplenty:light_blue_cobbled_terracotta",
+      "bugs_aplenty:lime_cobbled_terracotta",
+      "bugs_aplenty:yellow_cobbled_terracotta",
+      "bugs_aplenty:orange_cobbled_terracotta",
+      "bugs_aplenty:red_cobbled_terracotta",
+      "bugs_aplenty:cobbled_terracotta"
+    ],
+    "add_items": [
+      {
+        "item": "minecraft:moss_carpet",
+        "after": "minecraft:moss_block"
+      },
+      {
+        "item": "natures_spirit:red_moss_carpet",
+        "after": "natures_spirit:red_moss_block"
+      },
+      {
+        "item": "minecraft:calcite",
+        "after": "minecraft:amethyst_cluster"
+      },
+      {
+        "item": "leaflitter:leaflitter",
+        "after": "minecraft:leaf_litter"
+      },
+      {
+        "item": "species:wraptor_egg",
+        "after": "minecraft:sniffer_egg"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:combat"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "oreganized:silver_chestplate",
+        "after": "oreganized:silver_helmet"
+      },
+      {
+        "item": "oreganized:silver_leggings",
+        "after": "oreganized:silver_chestplate"
+      },
+      {
+        "item": "oreganized:silver_boots",
+        "after": "oreganized:silver_leggings"
+      },
+      {
+        "item": "oreganized:electrum_chestplate",
+        "after": "oreganized:electrum_helmet"
+      },
+      {
+        "item": "oreganized:electrum_leggings",
+        "after": "oreganized:electrum_chestplate"
+      },
+      {
+        "item": "oreganized:electrum_boots",
+        "after": "oreganized:electrum_leggings"
+      },
+      {
+        "item": "species:deflector_dummy",
+        "after": "minecraft:netherite_nautilus_armor"
+      },
+      {
+        "item": "minecraft:brown_egg",
+        "after": "minecraft:egg"
+      },
+      {
+        "item": "minecraft:blue_egg",
+        "after": "minecraft:brown_egg"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "alexscaves:primordial_caves"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "supplementaries:alexscaves/cannon_boat_pewen",
+        "after": "alexscaves:pewen_chest_boat"
+      }
+    ],
+    "order": []
+  }
+]

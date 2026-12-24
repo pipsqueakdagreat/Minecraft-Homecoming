@@ -1,0 +1,19 @@
+{
+  "values": {
+    "alexsmobsdelight:cave_centipede_soup": {
+      "cup_variant": "alexsmobsdelight:cave_centipede_soup_cup"
+    },
+	"alexsmobsdelight:cockroach_protein_soup": {
+      "cup_variant": "alexsmobsdelight:cockroach_protein_soup_cup"
+    },
+	"alexsmobsdelight:detoxify_soup": {
+      "cup_variant": "alexsmobsdelight:detoxify_soup_cup"
+    },
+	"alexsmobsdelight:mosquito_repellent_stew": {
+      "cup_variant": "alexsmobsdelight:mosquito_repellent_stew_cup"
+    },
+	"alexsmobs:sopa_de_macaco": {
+      "cup_variant": "alexsmobsdelight:sopa_de_macaco_cup"
+    }
+  }
+}

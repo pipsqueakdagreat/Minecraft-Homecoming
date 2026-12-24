@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "decorative_blocks:supports",
+  "tag": "decorative_blocks:supports",
+  "registry": "minecraft:item",
+  "enabled": true
+}

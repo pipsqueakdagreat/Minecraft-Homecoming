@@ -1,0 +1,13 @@
+filename = 'Oreganized 5.5.0+mc1.21.1.jar'
+name = 'Oreganized'
+side = 'both'
+
+[download]
+hash = 'eac69ccf3788493d41b169d8d152669d40a3f2b17008897d376ff9483adc9450aea1a99c7846882c08b4a150167543b0ddad52f70cb4e8fc698ff820e13a9cf0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/2FJutzEL/versions/yeVz1zeu/Oreganized 5.5.0%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = '2FJutzEL'
+version = 'yeVz1zeu'

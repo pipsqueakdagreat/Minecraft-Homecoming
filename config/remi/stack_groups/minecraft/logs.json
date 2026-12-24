@@ -1,0 +1,9 @@
+{
+  "id": "minecraft:logs",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:logs",
+	"minecraft:bamboo_block",
+	"minecraft:stripped_bamboo_block"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "minersdelight:copper_cups",
+  "type": "remi:group",
+  "contents": [
+    "minersdelight:copper_cup",
+	"minersdelight:water_cup",
+	"minersdelight:milk_cup",
+	"minersdelight:powder_snow_cup"
+  ]
+}

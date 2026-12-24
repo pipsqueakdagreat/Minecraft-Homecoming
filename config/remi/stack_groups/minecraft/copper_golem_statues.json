@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "minecraft:copper_golem_statues",
+  "tag": "minecraft:copper_golem_statues",
+  "registry": "minecraft:item",
+  "enabled": true
+}

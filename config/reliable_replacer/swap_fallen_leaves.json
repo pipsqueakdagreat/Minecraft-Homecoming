@@ -1,0 +1,5 @@
+{
+  "inputs": ["spawn:fallen_leaves"],
+  "output": "minecraft:leaf_litter",
+  "randomize_properties": ["segment_amount", "facing"]
+}

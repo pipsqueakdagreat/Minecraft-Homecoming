@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "decorative_blocks:beams",
+  "tag": "decorative_blocks:beams",
+  "registry": "minecraft:item",
+  "enabled": true
+}

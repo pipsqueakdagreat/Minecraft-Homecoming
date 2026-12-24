@@ -1,0 +1,47 @@
+{
+  "item.vanimals.bison_fur": "Plains Buffalo Fur",
+  "item.vanimals.bison_horn": "Plains Buffalo Horn",
+  "item.vanimals.foureyed_fish_eye": "Four-Eyed Fish Eye",
+
+  "item.vanimals.raw_bison": "Raw Plains Buffalo",
+  "item.vanimals.raw_foureyed_fish": "Four-Eyed Fish",
+  "item.vanimals.raw_mudskipper": "Dark Mudskipper",
+  "item.vanimals.cooked_bison": "Cooked Plains Buffalo",
+  "item.vanimals.cooked_foureyed_fish": "Cooked Four-Eyed Fish",
+  "item.vanimals.cooked_mudskipper": "Cooked Dark Mudskipper",
+  "item.vanimals.bison_spawn_egg": "Plains Buffalo Spawn Egg",
+  "item.vanimals.foureyed_fish_spawn_egg": "Four-Eyed Fish Spawn Egg",
+  "item.vanimals.mudskipper_spawn_egg": "Dark Mudskipper Spawn Egg",
+  "item.vanimals.napoleon_fish_spawn_egg": "Napoleon Fish Spawn Egg",
+
+  "item.vanimals.foureyed_fish_bucket": "Bucket of Four-Eyed Fish",
+  "item.vanimals.mudskipper_bucket": "Bucket of Dark Mudskipper",
+
+  "item.vanimals.apple_on_a_stick": "Apple on a stick",
+
+  "item.vanimals.muddy_melody_disc": "Music Disc",
+  "item.vanimals.muddy_melody_disc.desc": "Reaper - A Muddy Melody",
+
+
+  "entity.vanimals.bison": "Plains Buffalo",
+  "entity.vanimals.four_eyed_fish": "Four-Eyed Fish",
+  "entity.vanimals.mudskipper": "Dark Mudskipper",
+  "entity.vanimals.napoleon_fish": "Napoleon Fish",
+
+  "entity.vanimals.order.wander": " is now wandering",
+  "entity.vanimals.order.sit" : " is now sitting",
+
+  "sound.vanimals.bison_idle" : "Plains Buffalo grunts",
+  "sound.vanimals.bison_idle2" : "Plains Buffalo grunts",
+  "sound.vanimals.bison_hurt" : "Plains Buffalo hurt",
+  "sound.vanimals.bison_hurt2" : "Plains Buffalo hurt",
+  "sound.vanimals.bison_attack" : "Plains Buffalo attack",
+  "sound.vanimals.bison_attack_2" : "Plains Buffalo attack",
+  "sound.vanimals.bison_attack_3" : "Plains Buffalo attack",
+  "sound.vanimals.bison_roar" : "Plains Buffalo roar",
+  "sound.vanimals.bison_roar_2" : "Plains Buffalo roar",
+  "sound.vanimals.bison_death" : "Plains Buffalo death",
+  "sound.vanimals.bison_death_2" : "Plains Buffalo death",
+
+  "creativetab.vanimals.Vanimals": "Vanimals"
+}

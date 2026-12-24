@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "alexscaves:radon_lamps",
+  "tag": "alexscaves:radon_lamps",
+  "registry": "minecraft:item",
+  "enabled": true
+}

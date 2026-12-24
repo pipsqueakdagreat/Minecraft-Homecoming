@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "fish_n_ships:supply_rafts",
+  "tag": "fish_n_ships:supply_rafts",
+  "registry": "minecraft:item",
+  "enabled": true
+}

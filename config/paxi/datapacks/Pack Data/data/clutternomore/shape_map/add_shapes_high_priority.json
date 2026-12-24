@@ -1,0 +1,43 @@
+{
+  "priority": 250,
+  "add": {
+    "/(?<ns>[^:]+):(?<stem>.+)_fence/": [
+	  "${ns}:${stem}_fence_gate"
+	],
+	"/(?<ns>[^:]+):(?<stem>.+)_door/": [
+	  "${ns}:${stem}_trapdoor"
+	],
+	"/minecraft:(?<stem>.+)(?<!hanging)_sign/": [
+	  "minecraft:${stem}_hanging_sign",
+	  "supplementaries:way_sign_${stem}"
+	],
+	"/(?<ns>(?!minecraft:)[^:]+):(?<stem>.+)(?<!hanging)_sign/": [
+	  "${ns}:${stem}_hanging_sign",
+	  "supplementaries:${ns}/way_sign_${stem}"
+	],
+	"/farmersdelight:(?<color>(?:.+_)?)(?<!hanging_)canvas_sign/": [
+	  "farmersdelight:${color}hanging_canvas_sign"
+	],
+	"minecraft:iron_bars": [
+	  "supplementaries:iron_gate"
+	],
+	"supplementaries:gold_bars": [
+	  "supplementaries:gold_gate"
+	],
+	"supplementaries:daub": [
+	  "suppsquared:daub_slab",
+	  "suppsquared:daub_stairs"
+	],
+	"supplementaries:daub_frame": [
+	  "suppsquared:daub_frame_slab",
+	  "suppsquared:daub_frame_stairs"
+	],
+	"suppsquared:metal_frame": [
+      "suppsquared:metal_brace",
+      "suppsquared:metal_cross_brace"
+    ],
+	"aeronautics:andesite_propeller": [
+	  "aeronautics:wooden_propeller"
+	]
+  }
+}

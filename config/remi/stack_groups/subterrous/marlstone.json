@@ -1,0 +1,23 @@
+{
+  "id": "subterrous:marlstone",
+  "type": "remi:group",
+  "contents": [
+    "subterrous:marlstone",
+	"subterrous:white_marlstone",
+	"subterrous:light_gray_marlstone",
+	"subterrous:gray_marlstone",
+	"subterrous:black_marlstone",
+	"subterrous:brown_marlstone",
+	"subterrous:red_marlstone",
+	"subterrous:orange_marlstone",
+	"subterrous:yellow_marlstone",
+	"subterrous:lime_marlstone",
+	"subterrous:green_marlstone",
+	"subterrous:cyan_marlstone",
+	"subterrous:light_blue_marlstone",
+	"subterrous:blue_marlstone",
+	"subterrous:purple_marlstone",
+	"subterrous:magenta_marlstone",
+	"subterrous:pink_marlstone"
+  ]
+}

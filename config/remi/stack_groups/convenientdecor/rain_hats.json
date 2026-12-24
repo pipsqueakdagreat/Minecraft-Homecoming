@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "convenientdecor:rain_hats",
+  "tag": "convenientdecor:rain_hats",
+  "registry": "minecraft:item",
+  "enabled": true
+}

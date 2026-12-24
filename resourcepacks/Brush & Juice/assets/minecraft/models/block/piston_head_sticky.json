@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/templates/template_piston_head",
+	"textures": {
+		"arm": "minecraft:block/piston_arm",
+		"platform": "minecraft:block/piston_top_sticky",
+		"side": "minecraft:block/piston_side_sticky",
+		"top_bottom": "minecraft:block/piston_top_bottom"
+	}
+}

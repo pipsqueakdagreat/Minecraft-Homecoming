@@ -1,0 +1,5 @@
+{
+  "id": "convenientdecor:plastic_shovels",
+  "type": "remi:regex",
+  "regex": "convenientdecor:.*shovel"
+}

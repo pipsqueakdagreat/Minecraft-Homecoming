@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "antarchy:hoverboards",
+  "tag": "antarchy:hoverboards",
+  "registry": "minecraft:item",
+  "enabled": true
+}

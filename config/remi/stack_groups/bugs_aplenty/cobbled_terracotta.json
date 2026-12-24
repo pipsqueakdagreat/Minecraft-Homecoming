@@ -1,0 +1,5 @@
+{
+  "id": "bugs_aplenty:cobbled_terracotta",
+  "type": "remi:regex",
+  "regex": "bugs_aplenty:.*cobbled.*"
+}

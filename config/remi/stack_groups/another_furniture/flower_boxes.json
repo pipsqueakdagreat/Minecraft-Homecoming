@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "another_furniture:flower_boxes",
+  "tag": "another_furniture:flower_boxes",
+  "registry": "minecraft:item",
+  "enabled": true
+}

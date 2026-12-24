@@ -1,0 +1,13 @@
+filename = 'antarchy-2.6.1+1.21.1-neoforge.jar'
+name = 'Antarchy'
+side = 'both'
+
+[download]
+hash = '87a81a415bc8609f57c23f526f4a48dce72c512ec43872420f0aa39de7151e060ad88825311a864c3abaf649b59121a42b43676f54a254b81c59b08a67f463ff'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/bnrJEOg5/versions/SXUbzeWk/antarchy-2.6.1%2B1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'bnrJEOg5'
+version = 'SXUbzeWk'

@@ -1,0 +1,13 @@
+name = "Recreative"
+filename = "recreative-3.2.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7267f1273fbe6ee4cf1c2414ed7a5483b74fece4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9765161
+project-id = 1513300

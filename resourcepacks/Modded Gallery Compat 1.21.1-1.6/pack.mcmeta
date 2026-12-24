@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "pack_format": 34,
+    "supported_formats": {
+      "min_inclusive": 15,
+      "max_inclusive": 84
+    },
+    "description": "Modded Gallery Compat for versions 1.20 to 26.1"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "values": [
+	"windswept:chestnut_soup",
+	"windswept:christmas_pudding",
+	"windswept:cooked_goat",
+	"windswept:ginger_root",
+	"windswept:goat",
+	"windswept:goat_stew",
+	"windswept:minty_snow_cone",
+	"windswept:mutton_pie",
+	"windswept:spicy_snow_cone",
+	"windswept:sweet_snow_cone",
+	"windswept_delights:chestnut_risotto",
+	"windswept_delights:chocolate_snow_cone",
+	"windswept_delights:chorus_snow_cone",
+	"windswept_delights:christmas_pudding_slice",
+	"windswept_delights:cooked_goat_shanks",
+	"windswept_delights:lavender_salad",
+	"windswept_delights:melon_snow_cone",
+	"windswept_delights:mimosa_soup",
+	"windswept_delights:pumpkin_snow_cone",
+	"windswept_delights:snow_cone",
+    "windswept_delights:wild_berry_popsicle"
+  ]
+}

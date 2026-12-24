@@ -1,0 +1,18 @@
+{
+  "values": [
+    {
+      "id": "farmersrespite:coffee_bush",
+	  "render": [
+		"farmersrespite:coffee_stem",
+        "farmersrespite:coffee_bush_top"
+      ],
+      "components": [
+        "farmersrespite:coffee_bush",
+		"farmersrespite:coffee_bush_top",
+        "farmersrespite:coffee_stem_double",
+        "farmersrespite:coffee_stem_middle",
+        "farmersrespite:coffee_stem"
+      ]
+    }
+  ]
+}

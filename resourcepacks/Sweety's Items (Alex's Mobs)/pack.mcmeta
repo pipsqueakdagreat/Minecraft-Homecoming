@@ -1,0 +1,8 @@
+{
+  "pack": {
+	"pack_format": 34,
+    "min_format": 76,
+    "max_format": 1024,
+    "description": "Enhanced textures for Alex's Mobs items"
+  }
+}

@@ -1,0 +1,15 @@
+{
+	"wood_type.natures_spirit.willow": "Dark Willow",
+	"wood_type.natures_spirit.redwood": "Sequoia",
+	"wood_type.natures_spirit.maple": "Sycamore",
+	"wood_type.natures_spirit.fir": "Yew",
+	"wood_type.natures_spirit.mahogany": "Kapok",
+	
+	"leaves_type.natures_spirit.willow": "Dark Willow",
+	"leaves_type.natures_spirit.redwood": "Sequoia",
+	"leaves_type.natures_spirit.maple": "Sycamore",
+	"leaves_type.natures_spirit.fir": "Yew",
+	"leaves_type.natures_spirit.mahogany": "Kapok",
+	
+    "block_type.another_furniture.shelf": "%s Support"
+}

@@ -1,0 +1,13 @@
+name = "Van Backport Compat"
+filename = "vb-compat-2.4-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e4f65f924b623c7b3fddb89a81351acdb7686372"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9868784
+project-id = 1388531
