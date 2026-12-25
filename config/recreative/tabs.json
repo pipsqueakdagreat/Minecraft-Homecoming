@@ -2,6 +2,7 @@
   {
     "action": "remove_tab",
     "tab": [
+      "lootr:lootr",
       "vanillabackport:vanilla_backport",
       "subterrous:subterrous_compatibility",
       "netherexp:mod_compat",
@@ -78,7 +79,8 @@
       "blocky_rain:blocky_rain",
       "everycomp:everycomp",
       "subterrous:subterrous_compatibility",
-      "netherexp:mod_compat"
+      "netherexp:mod_compat",
+      "lootr:lootr"
     ]
   },
   {
