@@ -1,43 +1,7 @@
 {
-  "favorites": [
-    {
-      "stack": {
-        "type": "item",
-        "id": "minecraft:dark_oak_planks",
-        "amount": 54
-      }
-    },
-    {
-      "stack": {
-        "type": "item",
-        "id": "minecraft:dirt",
-        "amount": 4
-      }
-    }
-  ],
-  "lookup_history": [
-    "item:supplementaries:present",
-    "item:supplementaries:present_light_gray",
-    "item:alexsmobs:squid_grapple",
-    "item:alexsmobs:ghostly_pickaxe",
-    {
-      "type": "item",
-      "id": "minecraft:glass",
-      "amount": 2
-    }
-  ],
-  "craft_history": [
-    "supplementaries:present",
-    "minecraft:crafting_table",
-    "minecraft:spruce_boat",
-    "minecraft:spruce_planks",
-    "minecraft:stone_shovel",
-    "minecraft:stone_pickaxe",
-    "minecraft:stick",
-    "tanukidecor:diy_workbench",
-    "minecraft:snow_block",
-    "minecraft:shield"
-  ],
+  "favorites": [],
+  "lookup_history": [],
+  "craft_history": [],
   "recipe_defaults": {
     "added": [],
     "tags": {},
