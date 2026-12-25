@@ -1,8 +1,8 @@
 {
   "enabled": true,
   "show_internal_tab_ids": false,
-  "show_editor_button": true,
-  "enable_button_tooltip": true,
+  "show_editor_button": false,
+  "enable_button_tooltip": false,
   "editor_button_offset_x": -375,
   "editor_button_offset_y": 206,
   "custom_editor_button_texture": "",
