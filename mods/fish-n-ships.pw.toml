@@ -1,13 +1,13 @@
-name = "Fish N' Ships"
+name = "Fish 'N' Ships"
 filename = "fish_n_ships-neoforge-1.21.1-1.1.2.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "3dd71ce86fd3f68029cceab0b9152088f20af05c"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/dBB5hLnG/versions/qZLctUnG/fish_n_ships-neoforge-1.21.1-1.1.2.jar"
+hash-format = "sha512"
+hash = "39455e56f9908ea6e4ea49a807301b928f5f12d052a5e454a55dc3aaa25662c1a54d9809b56970c8f59f9dbdcccf6e50b28317b88ea5420e2c1f7f029dc39dde"
 
 [update]
-[update.curseforge]
-file-id = 9791514
-project-id = 1603064
+[update.modrinth]
+mod-id = "dBB5hLnG"
+version = "qZLctUnG"

@@ -1,13 +1,13 @@
-name = "Van Backport Compat"
+name = "Vanilla Backport Compat"
 filename = "vb-compat-2.4-1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "e4f65f924b623c7b3fddb89a81351acdb7686372"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/jcYHXHwz/versions/ctCEguuC/vb-compat-2.4-1.21.1.jar"
+hash-format = "sha512"
+hash = "dde1c04c9928bd487acff67af60232d71d68315d76e896c833c432940651ab37b24c792cf15104afa21b0aa7eaf102c62bc1177bfae8845d00bf6cfbdecc6e03"
 
 [update]
-[update.curseforge]
-file-id = 9868784
-project-id = 1388531
+[update.modrinth]
+mod-id = "jcYHXHwz"
+version = "ctCEguuC"
