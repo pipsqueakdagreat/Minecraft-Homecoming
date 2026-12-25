@@ -4510,7 +4510,7 @@ hash = "ec4da0e45340edbd147efb3a76a370cd48bf9fc159607bed2e8f97ec0819a7a7"
 
 [[files]]
 file = "config/recreative/tabs.json"
-hash = "bc28da5fe685ac8ca2848282d5be95e04aa4bd37c3cb14939667cb49162d6fa9"
+hash = "ce62c506932a95ce5ef5304217a98c323159739789926aad061e3fffdaa37425"
 
 [[files]]
 file = "config/recreative/tabs_unique.json.disabled"
@@ -4518,7 +4518,7 @@ hash = "a34f2f11f5b6a428687bca43a552deb4e77ce4d74f25709b27bb4307800b0635"
 
 [[files]]
 file = "config/recreative_settings.json"
-hash = "d7ac55ff8af09cffb36498bfe49bac1e310bdb39dd04f8ed770cb2d4d3ea4205"
+hash = "1d807d6b367f8ef7d15db833dab6622dbdf701e2456ab0f1f363fc5189f295d8"
 
 [[files]]
 file = "config/reliable_backpacks.json"
