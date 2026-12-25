@@ -6052,6 +6052,10 @@ hash = "4652700ee06b6435101176e2b633dfdddb46fc16cbdc376417e4e00ad26468f6"
 metafile = true
 
 [[files]]
+file = "options.txt"
+hash = "b8fbb8ebd265b10d4786dacaaef5c2723f2eee0515d760c6795227d342e52396"
+
+[[files]]
 file = "resourcepacks/Brush & Juice/18/assets/minecraft/textures/gui/container/gamemode_switcher.png"
 hash = "685276aa8c791e36689ae5f271326e2a79d173dbf00dbad4b8b23617427c951a"
 
