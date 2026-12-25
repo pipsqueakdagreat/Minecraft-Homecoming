@@ -8,7 +8,7 @@
 	#Shown as "By <author>" under the name.
 	"Pack Author" = ""
 	#The version of the pack this instance has, as it is named in meta.json (for example v63).
-	"Installed Version" = "v1.0.0"
+	"Installed Version" = "v1.0.1"
 	#The pack's CurseForge page: a full URL or the project id. Empty: the project id from Better Compatibility Checker.
 	CurseForge = ""
 	#The pack's Modrinth page: a full URL or the project slug. Empty: no Modrinth button.

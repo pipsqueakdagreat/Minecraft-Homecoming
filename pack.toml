@@ -1,12 +1,12 @@
 name = "Minecraft Homecoming"
 author = "Pipsqueak737"
-version = "1.0.0"
+version = "1.0.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "b3cd05ee6b6868f1a707b2dfed4f532b46762559e67ba189af70172333429c53"
+hash = "e8ff1175e97a1e1fe1af939caae337aa24b466cba2e717b6fdfa7d8926db14ce"
 
 [versions]
 minecraft = "1.21.1"

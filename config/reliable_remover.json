@@ -87,6 +87,7 @@
     "fish_n_ships:driftwood_raft",
     "fish_n_ships:driftwood_supply_raft",
     "netherexp:hogham",
-    "netherexp:cooked_hogham"
+    "netherexp:cooked_hogham",
+	"hapi:creature_net"
   ]
 }

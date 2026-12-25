@@ -538,7 +538,7 @@ hash = "caff37ee9f4a0f4fe7ef67940cb0b933bf9472545638c980003eae8a94bd5c5f"
 
 [[files]]
 file = "config/clutternomore/startup.toml"
-hash = "c4ad7e8823dd6cba966fbe499e1da435f22a40ed6de529624c809a964f976e68"
+hash = "4cd90a043b0bd69a7ee7b56dd827da74754bc3d8966270d1ed22531891780455"
 
 [[files]]
 file = "config/connector.json"
@@ -571,10 +571,6 @@ hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
 [[files]]
 file = "config/create-server.toml"
 hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
-
-[[files]]
-file = "config/createoxidized-common.toml"
-hash = "0cbbd7bdff7d37ecd859e636b0c2b19f125f3e2b468530e14abd3b547d206da3"
 
 [[files]]
 file = "config/crop-critters-config.toml"
@@ -758,7 +754,7 @@ hash = "a6eef930d175bd2ed9cf2b53df77c6f7ecadf1308db1db577aff6e47c7b59c72"
 
 [[files]]
 file = "config/modpackchangelogs-client.toml"
-hash = "e2c037ff9d7197e50587b7e3e3d596b1323b9767ba50006b0c5efc1f3692230b"
+hash = "a2c293f795a7d0d2a49f1c09d8af3ba29707dbfa433644638c0de684a76ab36a"
 
 [[files]]
 file = "config/moogs_structures.json"
@@ -2015,6 +2011,10 @@ hash = "6a76083e3d558b431f1d5361e76596c3303087076e1e61ad9f60c0dbcd61c488"
 [[files]]
 file = "config/paxi/resourcepacks/Pack Lang/assets/biomesoplenty/lang/en_us.json"
 hash = "652fe2f164df7b0ba2c1546434f4ecf015944a92c754e8b449920dc7fe5af3ef"
+
+[[files]]
+file = "config/paxi/resourcepacks/Pack Lang/assets/bugs_aplenty/lang/en_us.json"
+hash = "a5ef23bd331664e98d0c19c8a4cb2d93c3c1e4c3e9c21ae6e621f79d2fd61de1"
 
 [[files]]
 file = "config/paxi/resourcepacks/Pack Lang/assets/clutternomore/lang/en_us.json"
@@ -4538,7 +4538,7 @@ hash = "af826675564e0dda33c13a32643e0e3a9c02cf7b325b88478c939dc832afe2af"
 
 [[files]]
 file = "config/reliable_remover.json"
-hash = "7ea786db6b1c661c44c26ebe9e623e17710a50944378c4f003449346c633edd1"
+hash = "40612334107e1f7508ca3f99835d927dda9aff3c58cfadce4d8aa07d60a3b9ab"
 
 [[files]]
 file = "config/reliable_remover/removal_example.json.disabled"
@@ -5169,14 +5169,6 @@ file = "config/sizeable_foliage.properties"
 hash = "585eb23b90066d546eb7593096cb67b6a13e32a4a6dcf4fcee2921ddc324316c"
 
 [[files]]
-file = "config/sleep_tight-client.toml"
-hash = "1d1e61e92fa0ecbb52d6fe648864a1602c0c4f2e0cdda5b3d3ec991f0c0aff6c"
-
-[[files]]
-file = "config/sleep_tight-common.toml"
-hash = "d6ff508c6c8bbb5fe598b17d53eb21ac471f0659e3240ebfdcd4153793244ac0"
-
-[[files]]
 file = "config/slime_time.toml"
 hash = "dc84eb802628fb82f3d4691db4117303ad76eece8beb4fcac67e22012d66d476"
 
@@ -5279,10 +5271,6 @@ hash = "67d9613914a8abcd0b7258b7d607af23d3c4e7be82ebc4923335708f8ee3c3dd"
 [[files]]
 file = "config/walkers.json5"
 hash = "e85d0a0651e65adc3c05b37c1c3c21dfe733f81e6fbf2e227c00cae770db2859"
-
-[[files]]
-file = "config/waxedup-common.toml"
-hash = "19ad1cb5eaea9313ec5d6155f33f15ff5441ee6aa5b4650569b7f188830632ea"
 
 [[files]]
 file = "config/xaero/lib/client.cfg"
@@ -5460,6 +5448,11 @@ metafile = true
 [[files]]
 file = "mods/c2me.pw.toml"
 hash = "ad215cd8ecda2d49298edc6a4388948cdaeeb9b77cd9206f72c4f6f37d91558b"
+metafile = true
+
+[[files]]
+file = "mods/carry-me.pw.toml"
+hash = "fe0a093bcc57041ff4778207e2a9148a1c9d56a9407e14ab90e646d7d88852ba"
 metafile = true
 
 [[files]]
@@ -5650,6 +5643,11 @@ metafile = true
 [[files]]
 file = "mods/integrated-api.pw.toml"
 hash = "6f316dba664284e6878d3d3373073e893dfab418951fc727b6865e1917ae2a32"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
 
 [[files]]
@@ -5923,6 +5921,16 @@ hash = "5a9a51d8024fac91021dd163d5f651946851b6f5cd7ca57ef337375d6a3455db"
 metafile = true
 
 [[files]]
+file = "mods/sodium-dynamic-lights.pw.toml"
+hash = "ce214eee12c7b57b34b6ad24effac0f82454fd629a08a9ad8a2c1714c4effa6d"
+metafile = true
+
+[[files]]
+file = "mods/sodium-options-api.pw.toml"
+hash = "af8c827eafc0f67905c084ea64e056325a4f8458298212924f8f2bcc6f4f54aa"
+metafile = true
+
+[[files]]
 file = "mods/sodium-shadowy-path-blocks.pw.toml"
 hash = "65817dfe09e05ad62e3c92afdadd987dc9342c1503db303ca47e493152d20109"
 metafile = true
@@ -5989,7 +5997,7 @@ metafile = true
 
 [[files]]
 file = "mods/txnilib.pw.toml"
-hash = "658948ef7782f31b7cd3fee0a8efa4d53cd1a4086961f718a5220b5529949650"
+hash = "c6ff88922125e44f8da52fbb56a69610ce8a0cea0160f2450163d65b426069c8"
 metafile = true
 
 [[files]]
