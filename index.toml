@@ -5369,10 +5369,6 @@ file = "config/zfastnoise.mixin.properties"
 hash = "db72c5cbf059fd525e9ad54b70738fd2e3b75a83366924712ce5287a86fccf43"
 
 [[files]]
-file = "emi.json"
-hash = "19097cd1cb16d8fa38c1e0ddd3267a8b0fcd7857ee79af9d2b93a81af334b813"
-
-[[files]]
 file = "icon.png"
 hash = "6636abd0868ea4efbe97a51f12ae1ecbd4086a68ae98d9f1a38ed90661f11151"
 
@@ -6050,10 +6046,6 @@ metafile = true
 file = "mods/zfastnoise.pw.toml"
 hash = "4652700ee06b6435101176e2b633dfdddb46fc16cbdc376417e4e00ad26468f6"
 metafile = true
-
-[[files]]
-file = "options.txt"
-hash = "b8fbb8ebd265b10d4786dacaaef5c2723f2eee0515d760c6795227d342e52396"
 
 [[files]]
 file = "resourcepacks/Brush & Juice/18/assets/minecraft/textures/gui/container/gamemode_switcher.png"
